@@ -411,7 +411,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/bmi/bmi.spx",
-      "size": 8552
+      "size": 8616
     },
     {
       "name": "bmi_usa",
@@ -429,7 +429,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/bmr/bmr.spx",
-      "size": 8480
+      "size": 8608
     },
     {
       "name": "calories",
@@ -438,7 +438,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/calories/calories.spx",
-      "size": 8944
+      "size": 9104
     },
     {
       "name": "ideal_wt",
@@ -447,7 +447,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/ideal_wt/ideal_wt.spx",
-      "size": 9392
+      "size": 9584
     },
     {
       "name": "body_fat",
@@ -456,7 +456,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/body_fat/body_fat.spx",
-      "size": 8976
+      "size": 9168
     },
     {
       "name": "water",
@@ -465,7 +465,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/water/water.spx",
-      "size": 8656
+      "size": 8816
     },
     {
       "name": "loan",
@@ -474,7 +474,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/loan/loan.spx",
-      "size": 10448
+      "size": 10832
     },
     {
       "name": "tip",
@@ -483,7 +483,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/tip/tip.spx",
-      "size": 9184
+      "size": 9472
     },
     {
       "name": "discount",
@@ -492,7 +492,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/discount/discount.spx",
-      "size": 9224
+      "size": 9544
     },
     {
       "name": "compound",
@@ -501,7 +501,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/compound/compound.spx",
-      "size": 9344
+      "size": 9568
     },
     {
       "name": "goal_save",
@@ -510,7 +510,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/goal_save/goal_save.spx",
-      "size": 9304
+      "size": 9560
     },
     {
       "name": "mortgage",
@@ -519,7 +519,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/mortgage/mortgage.spx",
-      "size": 9384
+      "size": 9608
     },
     {
       "name": "apr",
@@ -528,7 +528,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/apr/apr.spx",
-      "size": 9352
+      "size": 9576
     },
     {
       "name": "percentage",
@@ -537,7 +537,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/percentage/percentage.spx",
-      "size": 9376
+      "size": 9536
     },
     {
       "name": "ratio",
@@ -555,7 +555,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/triangle/triangle.spx",
-      "size": 9816
+      "size": 9784
     },
     {
       "name": "circle",
@@ -591,7 +591,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/quadratic/quadratic.spx",
-      "size": 10088
+      "size": 10120
     },
     {
       "name": "factorial",
@@ -600,7 +600,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/factorial/factorial.spx",
-      "size": 9072
+      "size": 9136
     },
     {
       "name": "gcd_lcm",
@@ -627,7 +627,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/stats/stats.spx",
-      "size": 10168
+      "size": 10200
     },
     {
       "name": "std_dev",
@@ -654,7 +654,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/simple_int/simple_int.spx",
-      "size": 9336
+      "size": 9560
     },
     {
       "name": "tax",
@@ -663,7 +663,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/tax/tax.spx",
-      "size": 9208
+      "size": 9432
     },
     {
       "name": "fuel_cost",
@@ -672,7 +672,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/fuel_cost/fuel_cost.spx",
-      "size": 9472
+      "size": 9664
     },
     {
       "name": "trip_time",
@@ -681,7 +681,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/trip_time/trip_time.spx",
-      "size": 9280
+      "size": 9408
     },
     {
       "name": "pace",
@@ -690,7 +690,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/pace/pace.spx",
-      "size": 9048
+      "size": 9272
     },
     {
       "name": "ohms_law",
@@ -699,7 +699,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/ohms_law/ohms_law.spx",
-      "size": 9520
+      "size": 9616
     },
     {
       "name": "volt_drop",
@@ -708,7 +708,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/volt_drop/volt_drop.spx",
-      "size": 9520
+      "size": 9648
     },
     {
       "name": "v_divider",
@@ -726,7 +726,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/led_ohm/led_ohm.spx",
-      "size": 9440
+      "size": 9632
     },
     {
       "name": "battery",
@@ -735,7 +735,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/battery/battery.spx",
-      "size": 9304
+      "size": 9464
     },
     {
       "name": "bandwidth",
@@ -744,7 +744,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/bandwidth/bandwidth.spx",
-      "size": 9184
+      "size": 9472
     },
     {
       "name": "storage",
@@ -753,7 +753,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/storage/storage.spx",
-      "size": 9296
+      "size": 9552
     },
     {
       "name": "aspect",
@@ -762,7 +762,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/aspect/aspect.spx",
-      "size": 9120
+      "size": 9184
     },
     {
       "name": "ppi",
@@ -771,7 +771,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/ppi/ppi.spx",
-      "size": 9368
+      "size": 9528
     },
     {
       "name": "print_size",
@@ -780,7 +780,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/print_size/print_size.spx",
-      "size": 9248
+      "size": 9568
     },
     {
       "name": "depth_field",
@@ -798,7 +798,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/exposure/exposure.spx",
-      "size": 9000
+      "size": 8368
     },
     {
       "name": "focal_crop",
@@ -807,7 +807,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/focal_crop/focal_crop.spx",
-      "size": 9064
+      "size": 9192
     },
     {
       "name": "dilution",
@@ -816,7 +816,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/dilution/dilution.spx",
-      "size": 9408
+      "size": 9600
     },
     {
       "name": "molarity",
@@ -825,7 +825,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/molarity/molarity.spx",
-      "size": 9504
+      "size": 9568
     },
     {
       "name": "percent_chg",
@@ -834,7 +834,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/percent_chg/percent_chg.spx",
-      "size": 9240
+      "size": 9464
     },
     {
       "name": "average",
@@ -852,7 +852,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/grade/grade.spx",
-      "size": 8816
+      "size": 8912
     },
     {
       "name": "age",
@@ -861,7 +861,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/age/age.spx",
-      "size": 8600
+      "size": 8888
     },
     {
       "name": "date_diff",
@@ -870,7 +870,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/date_diff/date_diff.spx",
-      "size": 9144
+      "size": 9368
     },
     {
       "name": "week_number",
@@ -879,7 +879,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/week_number/week_number.spx",
-      "size": 9112
+      "size": 8984
     },
     {
       "name": "pregnancy",
@@ -897,7 +897,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/economy/economy.spx",
-      "size": 9152
+      "size": 9216
     },
     {
       "name": "ascii",
@@ -906,7 +906,7 @@
       "author": "Solis OS",
       "category": "Reference",
       "file": "catalog/ascii/ascii.spx",
-      "size": 10368
+      "size": 10400
     },
     {
       "name": "ascii_high",
@@ -942,7 +942,7 @@
       "author": "Solis OS",
       "category": "Reference",
       "file": "catalog/cubes/cubes.spx",
-      "size": 9696
+      "size": 9728
     },
     {
       "name": "powers_2",
@@ -978,7 +978,7 @@
       "author": "Solis OS",
       "category": "Reference",
       "file": "catalog/fibonacci/fibonacci.spx",
-      "size": 9856
+      "size": 9888
     },
     {
       "name": "roman",
@@ -987,7 +987,7 @@
       "author": "Solis OS",
       "category": "Reference",
       "file": "catalog/roman/roman.spx",
-      "size": 17680
+      "size": 17712
     },
     {
       "name": "fractions",
@@ -1005,7 +1005,7 @@
       "author": "Solis OS",
       "category": "Reference",
       "file": "catalog/times_1_6/times_1_6.spx",
-      "size": 7648
+      "size": 7680
     },
     {
       "name": "times_7_12",
@@ -1014,7 +1014,7 @@
       "author": "Solis OS",
       "category": "Reference",
       "file": "catalog/times_7_12/times_7_12.spx",
-      "size": 7680
+      "size": 7712
     },
     {
       "name": "trig_table",
@@ -1032,7 +1032,7 @@
       "author": "Solis OS",
       "category": "Reference",
       "file": "catalog/si_prefixes/si_prefixes.spx",
-      "size": 7936
+      "size": 7968
     },
     {
       "name": "greek",
@@ -1050,7 +1050,7 @@
       "author": "Solis OS",
       "category": "Reference",
       "file": "catalog/nato/nato.spx",
-      "size": 7840
+      "size": 7872
     },
     {
       "name": "morse",
@@ -1086,7 +1086,7 @@
       "author": "Solis OS",
       "category": "Reference",
       "file": "catalog/elem_p2/elem_p2.spx",
-      "size": 7488
+      "size": 7520
     },
     {
       "name": "elem_p3",
@@ -1095,7 +1095,7 @@
       "author": "Solis OS",
       "category": "Reference",
       "file": "catalog/elem_p3/elem_p3.spx",
-      "size": 7520
+      "size": 7552
     },
     {
       "name": "elem_p4",
@@ -1140,7 +1140,7 @@
       "author": "Solis OS",
       "category": "Reference",
       "file": "catalog/planets/planets.spx",
-      "size": 7520
+      "size": 7552
     },
     {
       "name": "moons",
@@ -1149,7 +1149,7 @@
       "author": "Solis OS",
       "category": "Reference",
       "file": "catalog/moons/moons.spx",
-      "size": 8016
+      "size": 8048
     },
     {
       "name": "zodiac",
@@ -1167,7 +1167,7 @@
       "author": "Solis OS",
       "category": "Reference",
       "file": "catalog/us_states/us_states.spx",
-      "size": 9120
+      "size": 9152
     },
     {
       "name": "capitals",
@@ -1185,7 +1185,7 @@
       "author": "Solis OS",
       "category": "Reference",
       "file": "catalog/cap_europe/cap_europe.spx",
-      "size": 8144
+      "size": 8176
     },
     {
       "name": "cap_asia",
@@ -1203,7 +1203,7 @@
       "author": "Solis OS",
       "category": "Reference",
       "file": "catalog/cap_africa/cap_africa.spx",
-      "size": 7648
+      "size": 7680
     },
     {
       "name": "cap_america",
@@ -1212,7 +1212,7 @@
       "author": "Solis OS",
       "category": "Reference",
       "file": "catalog/cap_america/cap_america.spx",
-      "size": 7680
+      "size": 7712
     },
     {
       "name": "resistor",
@@ -1266,7 +1266,7 @@
       "author": "Solis OS",
       "category": "Reference",
       "file": "catalog/color_names/color_names.spx",
-      "size": 8000
+      "size": 8032
     },
     {
       "name": "logic_gates",
@@ -1293,7 +1293,7 @@
       "author": "Solis OS",
       "category": "Reference",
       "file": "catalog/unicode/unicode.spx",
-      "size": 7984
+      "size": 8016
     },
     {
       "name": "case_lab",
@@ -1320,7 +1320,7 @@
       "author": "Solis OS",
       "category": "Text",
       "file": "catalog/line_tools/line_tools.spx",
-      "size": 9568
+      "size": 9600
     },
     {
       "name": "line_sort",
@@ -1329,7 +1329,7 @@
       "author": "Solis OS",
       "category": "Text",
       "file": "catalog/line_sort/line_sort.spx",
-      "size": 8480
+      "size": 8512
     },
     {
       "name": "line_clean",
@@ -1347,7 +1347,7 @@
       "author": "Solis OS",
       "category": "Text",
       "file": "catalog/reverse_lab/reverse_lab.spx",
-      "size": 7712
+      "size": 7744
     },
     {
       "name": "word_flip",
@@ -1365,7 +1365,7 @@
       "author": "Solis OS",
       "category": "Text",
       "file": "catalog/whitespace/whitespace.spx",
-      "size": 7424
+      "size": 7456
     },
     {
       "name": "cipher_lab",
@@ -1374,7 +1374,7 @@
       "author": "Solis OS",
       "category": "Text",
       "file": "catalog/cipher_lab/cipher_lab.spx",
-      "size": 7232
+      "size": 7264
     },
     {
       "name": "rot13",
@@ -1419,7 +1419,7 @@
       "author": "Solis OS",
       "category": "Text",
       "file": "catalog/binary_text/binary_text.spx",
-      "size": 6896
+      "size": 6928
     },
     {
       "name": "slugify",
@@ -1428,7 +1428,7 @@
       "author": "Solis OS",
       "category": "Text",
       "file": "catalog/slugify/slugify.spx",
-      "size": 7040
+      "size": 7072
     },
     {
       "name": "filter",
@@ -1437,7 +1437,7 @@
       "author": "Solis OS",
       "category": "Text",
       "file": "catalog/filter/filter.spx",
-      "size": 7040
+      "size": 7072
     },
     {
       "name": "vowel_play",
@@ -1455,7 +1455,7 @@
       "author": "Solis OS",
       "category": "Text",
       "file": "catalog/punctuation/punctuation.spx",
-      "size": 7104
+      "size": 7136
     },
     {
       "name": "numbers",
@@ -1464,7 +1464,7 @@
       "author": "Solis OS",
       "category": "Text",
       "file": "catalog/numbers/numbers.spx",
-      "size": 7520
+      "size": 7552
     },
     {
       "name": "repeat_text",
@@ -1482,7 +1482,7 @@
       "author": "Solis OS",
       "category": "Text",
       "file": "catalog/sort_words/sort_words.spx",
-      "size": 7776
+      "size": 7808
     },
     {
       "name": "current",
@@ -1914,7 +1914,7 @@
       "author": "Solis OS",
       "category": "Quiz",
       "file": "catalog/times_4/times_4.spx",
-      "size": 8288
+      "size": 8320
     },
     {
       "name": "times_5",
@@ -1923,7 +1923,7 @@
       "author": "Solis OS",
       "category": "Quiz",
       "file": "catalog/times_5/times_5.spx",
-      "size": 8256
+      "size": 8288
     },
     {
       "name": "times_6",
@@ -1932,7 +1932,7 @@
       "author": "Solis OS",
       "category": "Quiz",
       "file": "catalog/times_6/times_6.spx",
-      "size": 8288
+      "size": 8320
     },
     {
       "name": "times_7",
@@ -2022,7 +2022,7 @@
       "author": "Solis OS",
       "category": "Quiz",
       "file": "catalog/sub_10/sub_10.spx",
-      "size": 8160
+      "size": 8192
     },
     {
       "name": "sub_100",
@@ -2058,7 +2058,7 @@
       "author": "Solis OS",
       "category": "Quiz",
       "file": "catalog/doubles/doubles.spx",
-      "size": 8256
+      "size": 8288
     },
     {
       "name": "halves",
@@ -2094,7 +2094,7 @@
       "author": "Solis OS",
       "category": "Quiz",
       "file": "catalog/rounding/rounding.spx",
-      "size": 8352
+      "size": 8384
     },
     {
       "name": "gcd_quiz",
@@ -2103,7 +2103,7 @@
       "author": "Solis OS",
       "category": "Quiz",
       "file": "catalog/gcd_quiz/gcd_quiz.spx",
-      "size": 8288
+      "size": 8320
     },
     {
       "name": "roman_q",
@@ -2130,7 +2130,7 @@
       "author": "Solis OS",
       "category": "Quiz",
       "file": "catalog/prime_quiz/prime_quiz.spx",
-      "size": 8192
+      "size": 8224
     },
     {
       "name": "frac_quiz",
@@ -2139,7 +2139,7 @@
       "author": "Solis OS",
       "category": "Quiz",
       "file": "catalog/frac_quiz/frac_quiz.spx",
-      "size": 8320
+      "size": 8352
     },
     {
       "name": "time_math",
@@ -2148,7 +2148,7 @@
       "author": "Solis OS",
       "category": "Quiz",
       "file": "catalog/time_math/time_math.spx",
-      "size": 8512
+      "size": 8544
     },
     {
       "name": "money_math",
@@ -2166,7 +2166,7 @@
       "author": "Solis OS",
       "category": "Quiz",
       "file": "catalog/capitals_eu/capitals_eu.spx",
-      "size": 8128
+      "size": 8160
     },
     {
       "name": "capitals_na",
@@ -2175,7 +2175,7 @@
       "author": "Solis OS",
       "category": "Quiz",
       "file": "catalog/capitals_na/capitals_na.spx",
-      "size": 8192
+      "size": 8224
     },
     {
       "name": "capitals_sa",
@@ -2211,7 +2211,7 @@
       "author": "Solis OS",
       "category": "Quiz",
       "file": "catalog/capitals_oc/capitals_oc.spx",
-      "size": 8160
+      "size": 8192
     },
     {
       "name": "countries",
@@ -2220,7 +2220,7 @@
       "author": "Solis OS",
       "category": "Quiz",
       "file": "catalog/countries/countries.spx",
-      "size": 7904
+      "size": 7936
     },
     {
       "name": "rivers",
@@ -2229,7 +2229,7 @@
       "author": "Solis OS",
       "category": "Quiz",
       "file": "catalog/rivers/rivers.spx",
-      "size": 7936
+      "size": 7968
     },
     {
       "name": "mountains",
@@ -2238,7 +2238,7 @@
       "author": "Solis OS",
       "category": "Quiz",
       "file": "catalog/mountains/mountains.spx",
-      "size": 7936
+      "size": 7968
     },
     {
       "name": "oceans",
@@ -2247,7 +2247,7 @@
       "author": "Solis OS",
       "category": "Quiz",
       "file": "catalog/oceans/oceans.spx",
-      "size": 8064
+      "size": 8096
     },
     {
       "name": "islands",
@@ -2265,7 +2265,7 @@
       "author": "Solis OS",
       "category": "Quiz",
       "file": "catalog/state_caps/state_caps.spx",
-      "size": 8192
+      "size": 8224
     },
     {
       "name": "uk_cities",
@@ -2283,7 +2283,7 @@
       "author": "Solis OS",
       "category": "Quiz",
       "file": "catalog/currencies/currencies.spx",
-      "size": 8032
+      "size": 8064
     },
     {
       "name": "iso_codes",
@@ -2292,7 +2292,7 @@
       "author": "Solis OS",
       "category": "Quiz",
       "file": "catalog/iso_codes/iso_codes.spx",
-      "size": 8032
+      "size": 8064
     },
     {
       "name": "landmarks",
@@ -2310,7 +2310,7 @@
       "author": "Solis OS",
       "category": "Quiz",
       "file": "catalog/elements_q/elements_q.spx",
-      "size": 8064
+      "size": 8096
     },
     {
       "name": "elements_2",
@@ -2355,7 +2355,7 @@
       "author": "Solis OS",
       "category": "Quiz",
       "file": "catalog/biology/biology.spx",
-      "size": 8128
+      "size": 8160
     },
     {
       "name": "physics",
@@ -2364,7 +2364,7 @@
       "author": "Solis OS",
       "category": "Quiz",
       "file": "catalog/physics/physics.spx",
-      "size": 7968
+      "size": 8000
     },
     {
       "name": "chemistry",
@@ -2373,7 +2373,7 @@
       "author": "Solis OS",
       "category": "Quiz",
       "file": "catalog/chemistry/chemistry.spx",
-      "size": 7968
+      "size": 8000
     },
     {
       "name": "animals",
@@ -2391,7 +2391,7 @@
       "author": "Solis OS",
       "category": "Quiz",
       "file": "catalog/weather/weather.spx",
-      "size": 8032
+      "size": 8064
     },
     {
       "name": "ancient",
@@ -2400,7 +2400,7 @@
       "author": "Solis OS",
       "category": "Quiz",
       "file": "catalog/ancient/ancient.spx",
-      "size": 8072
+      "size": 8104
     },
     {
       "name": "us_history",
@@ -2409,7 +2409,7 @@
       "author": "Solis OS",
       "category": "Quiz",
       "file": "catalog/us_history/us_history.spx",
-      "size": 8064
+      "size": 8096
     },
     {
       "name": "world_wars",
@@ -2436,7 +2436,7 @@
       "author": "Solis OS",
       "category": "Quiz",
       "file": "catalog/inventions/inventions.spx",
-      "size": 8064
+      "size": 8096
     },
     {
       "name": "space_race",
@@ -2445,7 +2445,7 @@
       "author": "Solis OS",
       "category": "Quiz",
       "file": "catalog/space_race/space_race.spx",
-      "size": 8064
+      "size": 8096
     },
     {
       "name": "renaissance",
@@ -2508,7 +2508,7 @@
       "author": "Solis OS",
       "category": "Quiz",
       "file": "catalog/roots/roots.spx",
-      "size": 7968
+      "size": 8000
     },
     {
       "name": "parts_spch",
@@ -2526,7 +2526,7 @@
       "author": "Solis OS",
       "category": "Quiz",
       "file": "catalog/plurals/plurals.spx",
-      "size": 8064
+      "size": 8096
     },
     {
       "name": "homophones",
@@ -2535,7 +2535,7 @@
       "author": "Solis OS",
       "category": "Quiz",
       "file": "catalog/homophones/homophones.spx",
-      "size": 8000
+      "size": 8032
     },
     {
       "name": "painters",
@@ -2580,7 +2580,7 @@
       "author": "Solis OS",
       "category": "Quiz",
       "file": "catalog/architect/architect.spx",
-      "size": 8128
+      "size": 8160
     },
     {
       "name": "film",
@@ -2589,7 +2589,7 @@
       "author": "Solis OS",
       "category": "Quiz",
       "file": "catalog/film/film.spx",
-      "size": 8128
+      "size": 8160
     },
     {
       "name": "computers",
@@ -2598,7 +2598,7 @@
       "author": "Solis OS",
       "category": "Quiz",
       "file": "catalog/computers/computers.spx",
-      "size": 8096
+      "size": 8128
     },
     {
       "name": "bits_quiz",
@@ -2670,7 +2670,7 @@
       "author": "Solis OS",
       "category": "Quiz",
       "file": "catalog/olympics/olympics.spx",
-      "size": 8096
+      "size": 8128
     },
     {
       "name": "football",
@@ -2688,7 +2688,7 @@
       "author": "Solis OS",
       "category": "Quiz",
       "file": "catalog/tennis/tennis.spx",
-      "size": 8032
+      "size": 8064
     },
     {
       "name": "chess_q",
@@ -2697,7 +2697,7 @@
       "author": "Solis OS",
       "category": "Quiz",
       "file": "catalog/chess_q/chess_q.spx",
-      "size": 8032
+      "size": 8064
     },
     {
       "name": "cook_facts",
@@ -2715,7 +2715,7 @@
       "author": "Solis OS",
       "category": "Quiz",
       "file": "catalog/herbs/herbs.spx",
-      "size": 8000
+      "size": 8032
     },
     {
       "name": "cheeses",
@@ -2742,7 +2742,7 @@
       "author": "Solis OS",
       "category": "Reference",
       "file": "catalog/times_13/times_13.spx",
-      "size": 7456
+      "size": 7488
     },
     {
       "name": "times_14",
@@ -2751,7 +2751,7 @@
       "author": "Solis OS",
       "category": "Reference",
       "file": "catalog/times_14/times_14.spx",
-      "size": 7456
+      "size": 7488
     },
     {
       "name": "times_15",
@@ -2760,7 +2760,7 @@
       "author": "Solis OS",
       "category": "Reference",
       "file": "catalog/times_15/times_15.spx",
-      "size": 7456
+      "size": 7488
     },
     {
       "name": "times_16",
@@ -2769,7 +2769,7 @@
       "author": "Solis OS",
       "category": "Reference",
       "file": "catalog/times_16/times_16.spx",
-      "size": 7456
+      "size": 7488
     },
     {
       "name": "times_17",
@@ -2778,7 +2778,7 @@
       "author": "Solis OS",
       "category": "Reference",
       "file": "catalog/times_17/times_17.spx",
-      "size": 7456
+      "size": 7488
     },
     {
       "name": "times_18",
@@ -2787,7 +2787,7 @@
       "author": "Solis OS",
       "category": "Reference",
       "file": "catalog/times_18/times_18.spx",
-      "size": 7456
+      "size": 7488
     },
     {
       "name": "times_19",
@@ -2796,7 +2796,7 @@
       "author": "Solis OS",
       "category": "Reference",
       "file": "catalog/times_19/times_19.spx",
-      "size": 7456
+      "size": 7488
     },
     {
       "name": "times_20",
@@ -2805,7 +2805,7 @@
       "author": "Solis OS",
       "category": "Reference",
       "file": "catalog/times_20/times_20.spx",
-      "size": 7456
+      "size": 7488
     },
     {
       "name": "squares_2",
@@ -2814,7 +2814,7 @@
       "author": "Solis OS",
       "category": "Reference",
       "file": "catalog/squares_2/squares_2.spx",
-      "size": 12480
+      "size": 12512
     },
     {
       "name": "cubes_2",
@@ -2832,7 +2832,7 @@
       "author": "Solis OS",
       "category": "Reference",
       "file": "catalog/powers_4/powers_4.spx",
-      "size": 8192
+      "size": 8224
     },
     {
       "name": "powers_5",
@@ -2850,7 +2850,7 @@
       "author": "Solis OS",
       "category": "Reference",
       "file": "catalog/powers_6/powers_6.spx",
-      "size": 8288
+      "size": 8320
     },
     {
       "name": "powers_7",
@@ -2868,7 +2868,7 @@
       "author": "Solis OS",
       "category": "Reference",
       "file": "catalog/powers_8/powers_8.spx",
-      "size": 8384
+      "size": 8416
     },
     {
       "name": "powers_10",
@@ -2886,7 +2886,7 @@
       "author": "Solis OS",
       "category": "Reference",
       "file": "catalog/powers_12/powers_12.spx",
-      "size": 7968
+      "size": 8000
     },
     {
       "name": "powers_16",
@@ -2895,7 +2895,7 @@
       "author": "Solis OS",
       "category": "Reference",
       "file": "catalog/powers_16/powers_16.spx",
-      "size": 8064
+      "size": 8096
     },
     {
       "name": "square_root",
@@ -2913,7 +2913,7 @@
       "author": "Solis OS",
       "category": "Reference",
       "file": "catalog/cube_root/cube_root.spx",
-      "size": 9696
+      "size": 9728
     },
     {
       "name": "binary_8b",
@@ -2931,7 +2931,7 @@
       "author": "Solis OS",
       "category": "Reference",
       "file": "catalog/octal_0_255/octal_0_255.spx",
-      "size": 13152
+      "size": 13184
     },
     {
       "name": "hex_codes",
@@ -2949,7 +2949,7 @@
       "author": "Solis OS",
       "category": "Reference",
       "file": "catalog/roman_big/roman_big.spx",
-      "size": 15296
+      "size": 15328
     },
     {
       "name": "decimal_eq",
@@ -3021,7 +3021,7 @@
       "author": "Solis OS",
       "category": "Reference",
       "file": "catalog/radians/radians.spx",
-      "size": 9072
+      "size": 9104
     },
     {
       "name": "c_to_f",
@@ -3039,7 +3039,7 @@
       "author": "Solis OS",
       "category": "Reference",
       "file": "catalog/f_to_c/f_to_c.spx",
-      "size": 8336
+      "size": 8368
     },
     {
       "name": "kmh_to_mph",
@@ -3048,7 +3048,7 @@
       "author": "Solis OS",
       "category": "Reference",
       "file": "catalog/kmh_to_mph/kmh_to_mph.spx",
-      "size": 7728
+      "size": 7760
     },
     {
       "name": "mph_to_kmh",
@@ -3075,7 +3075,7 @@
       "author": "Solis OS",
       "category": "Reference",
       "file": "catalog/kg_to_lb/kg_to_lb.spx",
-      "size": 8240
+      "size": 8272
     },
     {
       "name": "lb_to_kg",
@@ -3084,7 +3084,7 @@
       "author": "Solis OS",
       "category": "Reference",
       "file": "catalog/lb_to_kg/lb_to_kg.spx",
-      "size": 8272
+      "size": 8304
     },
     {
       "name": "stone_to_kg",
@@ -3093,7 +3093,7 @@
       "author": "Solis OS",
       "category": "Reference",
       "file": "catalog/stone_to_kg/stone_to_kg.spx",
-      "size": 7952
+      "size": 7984
     },
     {
       "name": "oz_to_grams",
@@ -3111,7 +3111,7 @@
       "author": "Solis OS",
       "category": "Reference",
       "file": "catalog/cm_to_in/cm_to_in.spx",
-      "size": 8240
+      "size": 8272
     },
     {
       "name": "in_to_cm",
@@ -3138,7 +3138,7 @@
       "author": "Solis OS",
       "category": "Reference",
       "file": "catalog/ft_to_m/ft_to_m.spx",
-      "size": 7984
+      "size": 8016
     },
     {
       "name": "l_to_gal",
@@ -3165,7 +3165,7 @@
       "author": "Solis OS",
       "category": "Reference",
       "file": "catalog/acres_to_ha/acres_to_ha.spx",
-      "size": 8464
+      "size": 8496
     },
     {
       "name": "bar_to_psi",
@@ -3174,7 +3174,7 @@
       "author": "Solis OS",
       "category": "Reference",
       "file": "catalog/bar_to_psi/bar_to_psi.spx",
-      "size": 8272
+      "size": 8304
     },
     {
       "name": "psi_to_bar",
@@ -3183,7 +3183,7 @@
       "author": "Solis OS",
       "category": "Reference",
       "file": "catalog/psi_to_bar/psi_to_bar.spx",
-      "size": 7728
+      "size": 7760
     },
     {
       "name": "kpa_to_psi",
@@ -3201,7 +3201,7 @@
       "author": "Solis OS",
       "category": "Reference",
       "file": "catalog/w_to_hp/w_to_hp.spx",
-      "size": 8240
+      "size": 8272
     },
     {
       "name": "nm_to_ft_lb",
@@ -3219,7 +3219,7 @@
       "author": "Solis OS",
       "category": "Reference",
       "file": "catalog/dbm_to_mw/dbm_to_mw.spx",
-      "size": 7760
+      "size": 7792
     },
     {
       "name": "hz_period",
@@ -3237,7 +3237,7 @@
       "author": "Solis OS",
       "category": "Reference",
       "file": "catalog/us_pres/us_pres.spx",
-      "size": 8848
+      "size": 8880
     },
     {
       "name": "amendments",
@@ -3246,7 +3246,7 @@
       "author": "Solis OS",
       "category": "Reference",
       "file": "catalog/amendments/amendments.spx",
-      "size": 8336
+      "size": 8368
     },
     {
       "name": "constellat",
@@ -3255,7 +3255,7 @@
       "author": "Solis OS",
       "category": "Reference",
       "file": "catalog/constellat/constellat.spx",
-      "size": 8064
+      "size": 8096
     },
     {
       "name": "stars",
@@ -3327,7 +3327,7 @@
       "author": "Solis OS",
       "category": "Reference",
       "file": "catalog/cat_breeds/cat_breeds.spx",
-      "size": 7712
+      "size": 7744
     },
     {
       "name": "trees",
@@ -3399,7 +3399,7 @@
       "author": "Solis OS",
       "category": "Reference",
       "file": "catalog/hurricane/hurricane.spx",
-      "size": 7376
+      "size": 7408
     },
     {
       "name": "tornado_ef",
@@ -3453,7 +3453,7 @@
       "author": "Solis OS",
       "category": "Reference",
       "file": "catalog/regex/regex.spx",
-      "size": 7600
+      "size": 7632
     },
     {
       "name": "si_units",
@@ -3462,7 +3462,7 @@
       "author": "Solis OS",
       "category": "Reference",
       "file": "catalog/si_units/si_units.spx",
-      "size": 7616
+      "size": 7648
     },
     {
       "name": "res_colors",
@@ -3480,7 +3480,7 @@
       "author": "Solis OS",
       "category": "Reference",
       "file": "catalog/e12/e12.spx",
-      "size": 7456
+      "size": 7488
     },
     {
       "name": "note_freq",
@@ -3489,7 +3489,7 @@
       "author": "Solis OS",
       "category": "Reference",
       "file": "catalog/note_freq/note_freq.spx",
-      "size": 7600
+      "size": 7632
     },
     {
       "name": "poker_hands",
@@ -3516,7 +3516,7 @@
       "author": "Solis OS",
       "category": "Reference",
       "file": "catalog/rocks/rocks.spx",
-      "size": 7736
+      "size": 7768
     },
     {
       "name": "threads",
@@ -3552,7 +3552,7 @@
       "author": "Solis OS",
       "category": "Reference",
       "file": "catalog/resolution/resolution.spx",
-      "size": 7616
+      "size": 7648
     },
     {
       "name": "f_stops",
@@ -3570,7 +3570,7 @@
       "author": "Solis OS",
       "category": "Reference",
       "file": "catalog/chess_open/chess_open.spx",
-      "size": 7816
+      "size": 7848
     },
     {
       "name": "cocktails",
@@ -3579,7 +3579,7 @@
       "author": "Solis OS",
       "category": "Reference",
       "file": "catalog/cocktails/cocktails.spx",
-      "size": 7680
+      "size": 7712
     },
     {
       "name": "oven_gas",
@@ -3588,7 +3588,7 @@
       "author": "Solis OS",
       "category": "Reference",
       "file": "catalog/oven_gas/oven_gas.spx",
-      "size": 7504
+      "size": 7536
     },
     {
       "name": "times_21",
@@ -3597,7 +3597,7 @@
       "author": "Solis OS",
       "category": "Reference",
       "file": "catalog/times_21/times_21.spx",
-      "size": 7456
+      "size": 7488
     },
     {
       "name": "times_22",
@@ -3606,7 +3606,7 @@
       "author": "Solis OS",
       "category": "Reference",
       "file": "catalog/times_22/times_22.spx",
-      "size": 7456
+      "size": 7488
     },
     {
       "name": "times_23",
@@ -3615,7 +3615,7 @@
       "author": "Solis OS",
       "category": "Reference",
       "file": "catalog/times_23/times_23.spx",
-      "size": 7456
+      "size": 7488
     },
     {
       "name": "times_24",
@@ -3624,7 +3624,7 @@
       "author": "Solis OS",
       "category": "Reference",
       "file": "catalog/times_24/times_24.spx",
-      "size": 7456
+      "size": 7488
     },
     {
       "name": "times_25",
@@ -3633,7 +3633,7 @@
       "author": "Solis OS",
       "category": "Reference",
       "file": "catalog/times_25/times_25.spx",
-      "size": 7456
+      "size": 7488
     },
     {
       "name": "times_26",
@@ -3642,7 +3642,7 @@
       "author": "Solis OS",
       "category": "Reference",
       "file": "catalog/times_26/times_26.spx",
-      "size": 7456
+      "size": 7488
     },
     {
       "name": "times_27",
@@ -3651,7 +3651,7 @@
       "author": "Solis OS",
       "category": "Reference",
       "file": "catalog/times_27/times_27.spx",
-      "size": 7456
+      "size": 7488
     },
     {
       "name": "times_28",
@@ -3660,7 +3660,7 @@
       "author": "Solis OS",
       "category": "Reference",
       "file": "catalog/times_28/times_28.spx",
-      "size": 7456
+      "size": 7488
     },
     {
       "name": "times_29",
@@ -3669,7 +3669,7 @@
       "author": "Solis OS",
       "category": "Reference",
       "file": "catalog/times_29/times_29.spx",
-      "size": 7456
+      "size": 7488
     },
     {
       "name": "times_30",
@@ -3678,7 +3678,7 @@
       "author": "Solis OS",
       "category": "Reference",
       "file": "catalog/times_30/times_30.spx",
-      "size": 7456
+      "size": 7488
     },
     {
       "name": "squares_3",
@@ -3696,7 +3696,7 @@
       "author": "Solis OS",
       "category": "Reference",
       "file": "catalog/cubes_3/cubes_3.spx",
-      "size": 10080
+      "size": 10112
     },
     {
       "name": "pow_20",
@@ -3714,7 +3714,7 @@
       "author": "Solis OS",
       "category": "Reference",
       "file": "catalog/hex_256/hex_256.spx",
-      "size": 13344
+      "size": 13376
     },
     {
       "name": "octal_256",
@@ -3723,7 +3723,7 @@
       "author": "Solis OS",
       "category": "Reference",
       "file": "catalog/octal_256/octal_256.spx",
-      "size": 13344
+      "size": 13376
     },
     {
       "name": "roman_400",
@@ -3768,7 +3768,7 @@
       "author": "Solis OS",
       "category": "Reference",
       "file": "catalog/triang_2/triang_2.spx",
-      "size": 9760
+      "size": 9792
     },
     {
       "name": "sin_2",
@@ -3795,7 +3795,7 @@
       "author": "Solis OS",
       "category": "Reference",
       "file": "catalog/tan_table/tan_table.spx",
-      "size": 8112
+      "size": 8144
     },
     {
       "name": "radians_2",
@@ -3813,7 +3813,7 @@
       "author": "Solis OS",
       "category": "Reference",
       "file": "catalog/c_to_f_2/c_to_f_2.spx",
-      "size": 7904
+      "size": 7936
     },
     {
       "name": "f_to_c_2",
@@ -3822,7 +3822,7 @@
       "author": "Solis OS",
       "category": "Reference",
       "file": "catalog/f_to_c_2/f_to_c_2.spx",
-      "size": 8224
+      "size": 8256
     },
     {
       "name": "kmh_210",
@@ -3849,7 +3849,7 @@
       "author": "Solis OS",
       "category": "Reference",
       "file": "catalog/kg_205/kg_205.spx",
-      "size": 8768
+      "size": 8800
     },
     {
       "name": "lb_410",
@@ -3885,7 +3885,7 @@
       "author": "Solis OS",
       "category": "Reference",
       "file": "catalog/m_102/m_102.spx",
-      "size": 9792
+      "size": 9824
     },
     {
       "name": "ft_310",
@@ -3930,7 +3930,7 @@
       "author": "Solis OS",
       "category": "Reference",
       "file": "catalog/bar_21/bar_21.spx",
-      "size": 11568
+      "size": 11600
     },
     {
       "name": "psi_210",
@@ -3939,7 +3939,7 @@
       "author": "Solis OS",
       "category": "Reference",
       "file": "catalog/psi_210/psi_210.spx",
-      "size": 9280
+      "size": 9312
     },
     {
       "name": "w_2050",
@@ -3966,7 +3966,7 @@
       "author": "Solis OS",
       "category": "Reference",
       "file": "catalog/knots_62/knots_62.spx",
-      "size": 8224
+      "size": 8256
     },
     {
       "name": "trapezoid",
@@ -3975,7 +3975,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/trapezoid/trapezoid.spx",
-      "size": 8576
+      "size": 8672
     },
     {
       "name": "parallelog",
@@ -3984,7 +3984,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/parallelog/parallelog.spx",
-      "size": 8608
+      "size": 8672
     },
     {
       "name": "sphere",
@@ -3993,7 +3993,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/sphere/sphere.spx",
-      "size": 8712
+      "size": 8872
     },
     {
       "name": "cone",
@@ -4002,7 +4002,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/cone/cone.spx",
-      "size": 8800
+      "size": 8992
     },
     {
       "name": "pyramid",
@@ -4011,7 +4011,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/pyramid/pyramid.spx",
-      "size": 8776
+      "size": 8936
     },
     {
       "name": "ellipse",
@@ -4020,7 +4020,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/ellipse/ellipse.spx",
-      "size": 8928
+      "size": 9152
     },
     {
       "name": "ring",
@@ -4029,7 +4029,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/ring/ring.spx",
-      "size": 8672
+      "size": 8800
     },
     {
       "name": "sector",
@@ -4038,7 +4038,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/sector/sector.spx",
-      "size": 9024
+      "size": 9120
     },
     {
       "name": "box",
@@ -4047,7 +4047,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/box/box.spx",
-      "size": 8928
+      "size": 8992
     },
     {
       "name": "cube",
@@ -4056,7 +4056,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/cube/cube.spx",
-      "size": 8576
+      "size": 8608
     },
     {
       "name": "tank",
@@ -4065,7 +4065,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/tank/tank.spx",
-      "size": 8896
+      "size": 8992
     },
     {
       "name": "pipe",
@@ -4074,7 +4074,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/pipe/pipe.spx",
-      "size": 8960
+      "size": 8992
     },
     {
       "name": "room_area",
@@ -4083,7 +4083,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/room_area/room_area.spx",
-      "size": 8640
+      "size": 8800
     },
     {
       "name": "wall_area",
@@ -4092,7 +4092,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/wall_area/wall_area.spx",
-      "size": 8824
+      "size": 8920
     },
     {
       "name": "paint_need",
@@ -4101,7 +4101,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/paint_need/paint_need.spx",
-      "size": 8680
+      "size": 8872
     },
     {
       "name": "wallpaper",
@@ -4128,7 +4128,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/flooring/flooring.spx",
-      "size": 8488
+      "size": 8424
     },
     {
       "name": "concrete",
@@ -4137,7 +4137,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/concrete/concrete.spx",
-      "size": 8872
+      "size": 9000
     },
     {
       "name": "mulch",
@@ -4146,7 +4146,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/mulch/mulch.spx",
-      "size": 8608
+      "size": 8736
     },
     {
       "name": "gravel",
@@ -4155,7 +4155,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/gravel/gravel.spx",
-      "size": 8832
+      "size": 8992
     },
     {
       "name": "topsoil",
@@ -4164,7 +4164,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/topsoil/topsoil.spx",
-      "size": 8616
+      "size": 8744
     },
     {
       "name": "fence",
@@ -4173,7 +4173,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/fence/fence.spx",
-      "size": 8488
+      "size": 8616
     },
     {
       "name": "deck_boards",
@@ -4182,7 +4182,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/deck_boards/deck_boards.spx",
-      "size": 8616
+      "size": 8680
     },
     {
       "name": "board_feet",
@@ -4191,7 +4191,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/board_feet/board_feet.spx",
-      "size": 9096
+      "size": 9192
     },
     {
       "name": "roof_pitch",
@@ -4200,7 +4200,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/roof_pitch/roof_pitch.spx",
-      "size": 8512
+      "size": 8736
     },
     {
       "name": "roof_area",
@@ -4209,7 +4209,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/roof_area/roof_area.spx",
-      "size": 9040
+      "size": 9232
     },
     {
       "name": "stair_rise",
@@ -4218,7 +4218,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/stair_rise/stair_rise.spx",
-      "size": 8480
+      "size": 8608
     },
     {
       "name": "gear_ratio",
@@ -4227,7 +4227,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/gear_ratio/gear_ratio.spx",
-      "size": 8600
+      "size": 8792
     },
     {
       "name": "tire_size",
@@ -4236,7 +4236,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/tire_size/tire_size.spx",
-      "size": 8904
+      "size": 9064
     },
     {
       "name": "speedo_err",
@@ -4245,7 +4245,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/speedo_err/speedo_err.spx",
-      "size": 8720
+      "size": 8912
     },
     {
       "name": "engine_cc",
@@ -4254,7 +4254,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/engine_cc/engine_cc.spx",
-      "size": 8984
+      "size": 9112
     },
     {
       "name": "horsepower",
@@ -4263,7 +4263,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/horsepower/horsepower.spx",
-      "size": 8576
+      "size": 8736
     },
     {
       "name": "fuel_range",
@@ -4272,7 +4272,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/fuel_range/fuel_range.spx",
-      "size": 8488
+      "size": 8616
     },
     {
       "name": "trip_fuel",
@@ -4281,7 +4281,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/trip_fuel/trip_fuel.spx",
-      "size": 8848
+      "size": 9008
     },
     {
       "name": "ev_cost",
@@ -4290,7 +4290,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/ev_cost/ev_cost.spx",
-      "size": 8840
+      "size": 9000
     },
     {
       "name": "solar_size",
@@ -4299,7 +4299,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/solar_size/solar_size.spx",
-      "size": 8504
+      "size": 8632
     },
     {
       "name": "batt_life",
@@ -4308,7 +4308,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/batt_life/batt_life.spx",
-      "size": 8768
+      "size": 8896
     },
     {
       "name": "water_need",
@@ -4317,7 +4317,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/water_need/water_need.spx",
-      "size": 8632
+      "size": 8760
     },
     {
       "name": "steps_cal",
@@ -4326,7 +4326,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/steps_cal/steps_cal.spx",
-      "size": 8632
+      "size": 8824
     },
     {
       "name": "heart_rate",
@@ -4335,7 +4335,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/heart_rate/heart_rate.spx",
-      "size": 8648
+      "size": 8872
     },
     {
       "name": "one_rep_max",
@@ -4344,7 +4344,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/one_rep_max/one_rep_max.spx",
-      "size": 8568
+      "size": 8728
     },
     {
       "name": "dog_age",
@@ -4353,7 +4353,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/dog_age/dog_age.spx",
-      "size": 8392
+      "size": 8488
     },
     {
       "name": "cat_age",
@@ -4362,7 +4362,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/cat_age/cat_age.spx",
-      "size": 8680
+      "size": 8744
     },
     {
       "name": "a1c_eag",
@@ -4371,7 +4371,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/a1c_eag/a1c_eag.spx",
-      "size": 8424
+      "size": 8616
     },
     {
       "name": "glucose",
@@ -4380,7 +4380,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/glucose/glucose.spx",
-      "size": 8360
+      "size": 8488
     },
     {
       "name": "cholesterol",
@@ -4389,7 +4389,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/cholesterol/cholesterol.spx",
-      "size": 8376
+      "size": 8440
     },
     {
       "name": "bp_category",
@@ -4398,7 +4398,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/bp_category/bp_category.spx",
-      "size": 8240
+      "size": 8368
     },
     {
       "name": "waist_ratio",
@@ -4407,7 +4407,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/waist_ratio/waist_ratio.spx",
-      "size": 8384
+      "size": 8448
     },
     {
       "name": "protein",
@@ -4416,7 +4416,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/protein/protein.spx",
-      "size": 8480
+      "size": 8608
     },
     {
       "name": "macro_split",
@@ -4425,7 +4425,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/macro_split/macro_split.spx",
-      "size": 8992
+      "size": 9280
     },
     {
       "name": "recipe",
@@ -4434,7 +4434,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/recipe/recipe.spx",
-      "size": 8656
+      "size": 8848
     },
     {
       "name": "oven_temp",
@@ -4443,7 +4443,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/oven_temp/oven_temp.spx",
-      "size": 8376
+      "size": 8504
     },
     {
       "name": "dough_hydr",
@@ -4452,7 +4452,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/dough_hydr/dough_hydr.spx",
-      "size": 8424
+      "size": 8552
     },
     {
       "name": "brine",
@@ -4461,7 +4461,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/brine/brine.spx",
-      "size": 8576
+      "size": 8704
     },
     {
       "name": "coffee",
@@ -4470,7 +4470,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/coffee/coffee.spx",
-      "size": 8512
+      "size": 8544
     },
     {
       "name": "pizza_dough",
@@ -4479,7 +4479,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/pizza_dough/pizza_dough.spx",
-      "size": 8552
+      "size": 8744
     },
     {
       "name": "butter_swap",
@@ -4488,7 +4488,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/butter_swap/butter_swap.spx",
-      "size": 8520
+      "size": 8552
     },
     {
       "name": "flour_cups",
@@ -4497,7 +4497,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/flour_cups/flour_cups.spx",
-      "size": 8488
+      "size": 8552
     },
     {
       "name": "defrost",
@@ -4506,7 +4506,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/defrost/defrost.spx",
-      "size": 8240
+      "size": 8432
     },
     {
       "name": "pasta_port",
@@ -4515,7 +4515,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/pasta_port/pasta_port.spx",
-      "size": 8240
+      "size": 8432
     },
     {
       "name": "series_r",
@@ -4524,7 +4524,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/series_r/series_r.spx",
-      "size": 8912
+      "size": 9072
     },
     {
       "name": "rc_time",
@@ -4533,7 +4533,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/rc_time/rc_time.spx",
-      "size": 8632
+      "size": 8728
     },
     {
       "name": "lc_freq",
@@ -4551,7 +4551,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/antenna/antenna.spx",
-      "size": 8584
+      "size": 8712
     },
     {
       "name": "inverter",
@@ -4560,7 +4560,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/inverter/inverter.spx",
-      "size": 8712
+      "size": 8776
     },
     {
       "name": "generator",
@@ -4569,7 +4569,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/generator/generator.spx",
-      "size": 8624
+      "size": 8752
     },
     {
       "name": "ups_runtime",
@@ -4578,7 +4578,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/ups_runtime/ups_runtime.spx",
-      "size": 8664
+      "size": 8792
     },
     {
       "name": "insulation",
@@ -4587,7 +4587,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/insulation/insulation.spx",
-      "size": 8576
+      "size": 8640
     },
     {
       "name": "heat_loss",
@@ -4596,7 +4596,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/heat_loss/heat_loss.spx",
-      "size": 8672
+      "size": 8736
     },
     {
       "name": "aircon_btu",
@@ -4605,7 +4605,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/aircon_btu/aircon_btu.spx",
-      "size": 8616
+      "size": 8808
     },
     {
       "name": "heater_size",
@@ -4614,7 +4614,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/heater_size/heater_size.spx",
-      "size": 8744
+      "size": 8936
     },
     {
       "name": "tile_glue",
@@ -4623,7 +4623,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/tile_glue/tile_glue.spx",
-      "size": 8440
+      "size": 8504
     },
     {
       "name": "screed",
@@ -4632,7 +4632,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/screed/screed.spx",
-      "size": 8680
+      "size": 8808
     },
     {
       "name": "plaster",
@@ -4641,7 +4641,7 @@
       "author": "Solis OS",
       "category": "Calculators",
       "file": "catalog/plaster/plaster.spx",
-      "size": 8680
+      "size": 8744
     },
     {
       "name": "all_upper",
@@ -4650,7 +4650,7 @@
       "author": "Solis OS",
       "category": "Text",
       "file": "catalog/all_upper/all_upper.spx",
-      "size": 6672
+      "size": 6704
     },
     {
       "name": "all_lower",
@@ -4659,7 +4659,7 @@
       "author": "Solis OS",
       "category": "Text",
       "file": "catalog/all_lower/all_lower.spx",
-      "size": 6672
+      "size": 6704
     },
     {
       "name": "title_it",
@@ -4695,7 +4695,7 @@
       "author": "Solis OS",
       "category": "Text",
       "file": "catalog/spaces_out/spaces_out.spx",
-      "size": 7072
+      "size": 7104
     },
     {
       "name": "line_dedup",
@@ -4713,7 +4713,7 @@
       "author": "Solis OS",
       "category": "Text",
       "file": "catalog/sort_it/sort_it.spx",
-      "size": 7744
+      "size": 7776
     },
     {
       "name": "flip_it",
@@ -4722,7 +4722,7 @@
       "author": "Solis OS",
       "category": "Text",
       "file": "catalog/flip_it/flip_it.spx",
-      "size": 7168
+      "size": 7200
     },
     {
       "name": "mirror_it",
@@ -4740,7 +4740,7 @@
       "author": "Solis OS",
       "category": "Text",
       "file": "catalog/caesar_3/caesar_3.spx",
-      "size": 7040
+      "size": 7072
     },
     {
       "name": "atbash_2",
@@ -4758,7 +4758,7 @@
       "author": "Solis OS",
       "category": "Text",
       "file": "catalog/morse_2/morse_2.spx",
-      "size": 7752
+      "size": 7784
     },
     {
       "name": "hex_2",
@@ -4767,7 +4767,7 @@
       "author": "Solis OS",
       "category": "Text",
       "file": "catalog/hex_2/hex_2.spx",
-      "size": 7752
+      "size": 7784
     },
     {
       "name": "binary_2",
@@ -4776,7 +4776,7 @@
       "author": "Solis OS",
       "category": "Text",
       "file": "catalog/binary_2/binary_2.spx",
-      "size": 7752
+      "size": 7784
     },
     {
       "name": "slug_2",
@@ -4785,7 +4785,7 @@
       "author": "Solis OS",
       "category": "Text",
       "file": "catalog/slug_2/slug_2.spx",
-      "size": 7040
+      "size": 7072
     },
     {
       "name": "digit_only",
@@ -4812,7 +4812,7 @@
       "author": "Solis OS",
       "category": "Text",
       "file": "catalog/quoted/quoted.spx",
-      "size": 7104
+      "size": 7136
     },
     {
       "name": "repeat_2",
@@ -4839,7 +4839,7 @@
       "author": "Solis OS",
       "category": "Text",
       "file": "catalog/upper_lines/upper_lines.spx",
-      "size": 7456
+      "size": 7488
     },
     {
       "name": "lower_lines",
@@ -4848,7 +4848,7 @@
       "author": "Solis OS",
       "category": "Text",
       "file": "catalog/lower_lines/lower_lines.spx",
-      "size": 7456
+      "size": 7488
     },
     {
       "name": "first_upper",
@@ -4861,3 +4861,4 @@
     }
   ]
 }
+

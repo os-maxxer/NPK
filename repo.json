@@ -1,147 +1,4863 @@
 {
-    "name": "solis-packages",
-    "description": "Official Solis OS package repository",
-    "version": 2,
-    "packages": [
-        {
-            "name": "terminal",
-            "version": "1.1.0",
-            "description": "Helios shell with the Solis command set",
-            "author": "Solis OS",
-            "file": "terminal/terminal.spx",
-            "legacy": "terminal.npx",
-            "size": 76448,
-            "slot": 0
-        },
-        {
-            "name": "notepad",
-            "version": "1.1.0",
-            "description": "Plain text notes with save and load",
-            "author": "Solis OS",
-            "file": "notepad/notepad.spx",
-            "legacy": "notepad.npx",
-            "size": 6768,
-            "slot": 1
-        },
-        {
-            "name": "paint",
-            "version": "1.1.0",
-            "description": "Small drawing app with brushes and fills",
-            "author": "Solis OS",
-            "file": "paint/paint.spx",
-            "legacy": "paint.npx",
-            "size": 7128,
-            "slot": 2
-        },
-        {
-            "name": "settings",
-            "version": "1.1.0",
-            "description": "Themes, wallpapers, sound and system info",
-            "author": "Solis OS",
-            "file": "settings/settings.spx",
-            "legacy": "settings.npx",
-            "size": 19688,
-            "slot": 3
-        },
-        {
-            "name": "filebrowser",
-            "version": "1.1.0",
-            "description": "Browse the SolFS disk and open files",
-            "author": "Solis OS",
-            "file": "filebrowser/filebrowser.spx",
-            "legacy": "filebrowser.npx",
-            "size": 22560,
-            "slot": 4
-        },
-        {
-            "name": "taskmanager",
-            "version": "1.1.0",
-            "description": "CPU, RAM, uptime and installed apps",
-            "author": "Solis OS",
-            "file": "taskmanager/taskmanager.spx",
-            "legacy": "taskmanager.npx",
-            "size": 5296,
-            "slot": 5
-        },
-        {
-            "name": "solpkg",
-            "version": "1.2.1",
-            "description": "Package manager: fetch with size, confirm, progress",
-            "author": "Solis OS",
-            "file": "solpkg/solpkg.spx",
-            "legacy": "solpkg.npx",
-            "size": 21344,
-            "slot": 6
-        },
-        {
-            "name": "editor",
-            "version": "1.1.0",
-            "description": "Syntax-highlighting editor for C, Lua, ASM, HTML",
-            "author": "Solis OS",
-            "file": "editor/editor.spx",
-            "legacy": "editor.npx",
-            "size": 15136,
-            "slot": 7
-        },
-        {
-            "name": "tetris",
-            "version": "1.1.0",
-            "description": "Tetris with hold, next and scoring",
-            "author": "Solis OS",
-            "file": "tetris/tetris.spx",
-            "legacy": "tetris.npx",
-            "size": 9216,
-            "slot": 8
-        },
-        {
-            "name": "blocks",
-            "version": "1.1.0",
-            "description": "Solis Blocks puzzle game",
-            "author": "Solis OS",
-            "file": "blocks/blocks.spx",
-            "legacy": "blocks.npx",
-            "size": 17064,
-            "slot": 9
-        },
-        {
-            "name": "calculator",
-            "version": "1.1.0",
-            "description": "Scientific calculator with memory",
-            "author": "Solis OS",
-            "file": "calculator/calculator.spx",
-            "legacy": "calculator.npx",
-            "size": 6176,
-            "slot": 10
-        },
-        {
-            "name": "doom",
-            "version": "1.1.0",
-            "description": "Doom shareware (Extra edition)",
-            "author": "Solis OS",
-            "file": "doom/doom.spx",
-            "legacy": "doom.npx",
-            "size": 693016,
-            "slot": 11
-        },
-        {
-            "name": "browser",
-            "version": "1.1.0",
-            "description": "Solis Browser - HTML, CSS, JS, images, UTF-8",
-            "author": "Solis OS",
-            "file": "browser/browser.spx",
-            "legacy": "browser.npx",
-            "size": 173328,
-            "slot": 12
-        },
-        {
-            "name": "ck3",
-            "version": "1.4.0",
-            "description": "Crusader Kings III - 1066 courts, wars, sieges, saves",
-            "author": "Solis OS",
-            "file": "ck3/ck3.spx",
-            "legacy": "ck3.npx",
-            "size": 98920,
-            "slot": 13
-        }
-    ]
+  "name": "solis-packages",
+  "description": "Official Solis OS package repository",
+  "version": 3,
+  "packages": [
+    {
+      "name": "terminal",
+      "version": "1.1.0",
+      "description": "Helios shell with the Solis command set",
+      "author": "Solis OS",
+      "file": "terminal/terminal.spx",
+      "legacy": "terminal.npx",
+      "size": 76448,
+      "slot": 0
+    },
+    {
+      "name": "notepad",
+      "version": "1.1.0",
+      "description": "Plain text notes with save and load",
+      "author": "Solis OS",
+      "file": "notepad/notepad.spx",
+      "legacy": "notepad.npx",
+      "size": 6768,
+      "slot": 1
+    },
+    {
+      "name": "paint",
+      "version": "1.1.0",
+      "description": "Small drawing app with brushes and fills",
+      "author": "Solis OS",
+      "file": "paint/paint.spx",
+      "legacy": "paint.npx",
+      "size": 7128,
+      "slot": 2
+    },
+    {
+      "name": "settings",
+      "version": "1.1.0",
+      "description": "Themes, wallpapers, sound and system info",
+      "author": "Solis OS",
+      "file": "settings/settings.spx",
+      "legacy": "settings.npx",
+      "size": 19688,
+      "slot": 3
+    },
+    {
+      "name": "filebrowser",
+      "version": "1.1.0",
+      "description": "Browse the SolFS disk and open files",
+      "author": "Solis OS",
+      "file": "filebrowser/filebrowser.spx",
+      "legacy": "filebrowser.npx",
+      "size": 22560,
+      "slot": 4
+    },
+    {
+      "name": "taskmanager",
+      "version": "1.1.0",
+      "description": "CPU, RAM, uptime and installed apps",
+      "author": "Solis OS",
+      "file": "taskmanager/taskmanager.spx",
+      "legacy": "taskmanager.npx",
+      "size": 5296,
+      "slot": 5
+    },
+    {
+      "name": "solpkg",
+      "version": "1.2.1",
+      "description": "Package manager: fetch with size, confirm, progress",
+      "author": "Solis OS",
+      "file": "solpkg/solpkg.spx",
+      "legacy": "solpkg.npx",
+      "size": 21344,
+      "slot": 6
+    },
+    {
+      "name": "editor",
+      "version": "1.1.0",
+      "description": "Syntax-highlighting editor for C, Lua, ASM, HTML",
+      "author": "Solis OS",
+      "file": "editor/editor.spx",
+      "legacy": "editor.npx",
+      "size": 15136,
+      "slot": 7
+    },
+    {
+      "name": "tetris",
+      "version": "1.1.0",
+      "description": "Tetris with hold, next and scoring",
+      "author": "Solis OS",
+      "file": "tetris/tetris.spx",
+      "legacy": "tetris.npx",
+      "size": 9216,
+      "slot": 8
+    },
+    {
+      "name": "blocks",
+      "version": "1.1.0",
+      "description": "Solis Blocks puzzle game",
+      "author": "Solis OS",
+      "file": "blocks/blocks.spx",
+      "legacy": "blocks.npx",
+      "size": 17064,
+      "slot": 9
+    },
+    {
+      "name": "calculator",
+      "version": "1.1.0",
+      "description": "Scientific calculator with memory",
+      "author": "Solis OS",
+      "file": "calculator/calculator.spx",
+      "legacy": "calculator.npx",
+      "size": 6176,
+      "slot": 10
+    },
+    {
+      "name": "doom",
+      "version": "1.1.0",
+      "description": "Doom shareware (Extra edition)",
+      "author": "Solis OS",
+      "file": "doom/doom.spx",
+      "legacy": "doom.npx",
+      "size": 693016,
+      "slot": 11
+    },
+    {
+      "name": "browser",
+      "version": "1.1.0",
+      "description": "Solis Browser - HTML, CSS, JS, images, UTF-8",
+      "author": "Solis OS",
+      "file": "browser/browser.spx",
+      "legacy": "browser.npx",
+      "size": 173328,
+      "slot": 12
+    },
+    {
+      "name": "ck3",
+      "version": "1.4.0",
+      "description": "Crusader Kings III - 1066 courts, wars, sieges, saves",
+      "author": "Solis OS",
+      "file": "ck3/ck3.spx",
+      "legacy": "ck3.npx",
+      "size": 98920,
+      "slot": 13
+    },
+    {
+      "name": "length",
+      "version": "1.0.0",
+      "description": "Metric and imperial length",
+      "author": "Solis OS",
+      "category": "Utilities",
+      "file": "catalog/length/length.spx",
+      "size": 7376
+    },
+    {
+      "name": "length_imp",
+      "version": "1.0.0",
+      "description": "Imperial length and surveying",
+      "author": "Solis OS",
+      "category": "Utilities",
+      "file": "catalog/length_imp/length_imp.spx",
+      "size": 7360
+    },
+    {
+      "name": "mass",
+      "version": "1.0.0",
+      "description": "Metric and imperial mass",
+      "author": "Solis OS",
+      "category": "Utilities",
+      "file": "catalog/mass/mass.spx",
+      "size": 7360
+    },
+    {
+      "name": "temperature",
+      "version": "1.0.0",
+      "description": "Celsius, Fahrenheit, Kelvin",
+      "author": "Solis OS",
+      "category": "Utilities",
+      "file": "catalog/temperature/temperature.spx",
+      "size": 7232
+    },
+    {
+      "name": "area",
+      "version": "1.0.0",
+      "description": "Metric and imperial area",
+      "author": "Solis OS",
+      "category": "Utilities",
+      "file": "catalog/area/area.spx",
+      "size": 7432
+    },
+    {
+      "name": "volume",
+      "version": "1.0.0",
+      "description": "Metric and imperial volume",
+      "author": "Solis OS",
+      "category": "Utilities",
+      "file": "catalog/volume/volume.spx",
+      "size": 7456
+    },
+    {
+      "name": "speed",
+      "version": "1.0.0",
+      "description": "Speed and pace units",
+      "author": "Solis OS",
+      "category": "Utilities",
+      "file": "catalog/speed/speed.spx",
+      "size": 7256
+    },
+    {
+      "name": "time_units",
+      "version": "1.0.0",
+      "description": "Durations from milliseconds to years",
+      "author": "Solis OS",
+      "category": "Utilities",
+      "file": "catalog/time_units/time_units.spx",
+      "size": 7320
+    },
+    {
+      "name": "data_size",
+      "version": "1.0.0",
+      "description": "Bytes, bits and binary prefixes",
+      "author": "Solis OS",
+      "category": "Utilities",
+      "file": "catalog/data_size/data_size.spx",
+      "size": 7336
+    },
+    {
+      "name": "data_rate",
+      "version": "1.0.0",
+      "description": "Bits and bytes per second",
+      "author": "Solis OS",
+      "category": "Utilities",
+      "file": "catalog/data_rate/data_rate.spx",
+      "size": 7280
+    },
+    {
+      "name": "pressure",
+      "version": "1.0.0",
+      "description": "Pressure and vacuum",
+      "author": "Solis OS",
+      "category": "Utilities",
+      "file": "catalog/pressure/pressure.spx",
+      "size": 7264
+    },
+    {
+      "name": "energy",
+      "version": "1.0.0",
+      "description": "Energy and heat",
+      "author": "Solis OS",
+      "category": "Utilities",
+      "file": "catalog/energy/energy.spx",
+      "size": 7320
+    },
+    {
+      "name": "power",
+      "version": "1.0.0",
+      "description": "Power and heat output",
+      "author": "Solis OS",
+      "category": "Utilities",
+      "file": "catalog/power/power.spx",
+      "size": 7256
+    },
+    {
+      "name": "angle",
+      "version": "1.0.0",
+      "description": "Angles and rotations",
+      "author": "Solis OS",
+      "category": "Utilities",
+      "file": "catalog/angle/angle.spx",
+      "size": 7240
+    },
+    {
+      "name": "force",
+      "version": "1.0.0",
+      "description": "Force and weight",
+      "author": "Solis OS",
+      "category": "Utilities",
+      "file": "catalog/force/force.spx",
+      "size": 7200
+    },
+    {
+      "name": "torque",
+      "version": "1.0.0",
+      "description": "Torque and moment",
+      "author": "Solis OS",
+      "category": "Utilities",
+      "file": "catalog/torque/torque.spx",
+      "size": 7192
+    },
+    {
+      "name": "frequency",
+      "version": "1.0.0",
+      "description": "Frequency and rotation rate",
+      "author": "Solis OS",
+      "category": "Utilities",
+      "file": "catalog/frequency/frequency.spx",
+      "size": 7200
+    },
+    {
+      "name": "density",
+      "version": "1.0.0",
+      "description": "Density of materials",
+      "author": "Solis OS",
+      "category": "Utilities",
+      "file": "catalog/density/density.spx",
+      "size": 7200
+    },
+    {
+      "name": "flow",
+      "version": "1.0.0",
+      "description": "Liquid and gas flow",
+      "author": "Solis OS",
+      "category": "Utilities",
+      "file": "catalog/flow/flow.spx",
+      "size": 7272
+    },
+    {
+      "name": "cooking",
+      "version": "1.0.0",
+      "description": "Cooking measures",
+      "author": "Solis OS",
+      "category": "Utilities",
+      "file": "catalog/cooking/cooking.spx",
+      "size": 7376
+    },
+    {
+      "name": "weight_cook",
+      "version": "1.0.0",
+      "description": "Recipe weights",
+      "author": "Solis OS",
+      "category": "Utilities",
+      "file": "catalog/weight_cook/weight_cook.spx",
+      "size": 7336
+    },
+    {
+      "name": "shoe_size",
+      "version": "1.0.0",
+      "description": "US, UK and EU shoe sizes",
+      "author": "Solis OS",
+      "category": "Utilities",
+      "file": "catalog/shoe_size/shoe_size.spx",
+      "size": 7216
+    },
+    {
+      "name": "screen_size",
+      "version": "1.0.0",
+      "description": "Screen and image dimensions",
+      "author": "Solis OS",
+      "category": "Utilities",
+      "file": "catalog/screen_size/screen_size.spx",
+      "size": 7192
+    },
+    {
+      "name": "fuel_use",
+      "version": "1.0.0",
+      "description": "Fuel consumption",
+      "author": "Solis OS",
+      "category": "Utilities",
+      "file": "catalog/fuel_use/fuel_use.spx",
+      "size": 7192
+    },
+    {
+      "name": "radiation",
+      "version": "1.0.0",
+      "description": "Radioactivity",
+      "author": "Solis OS",
+      "category": "Utilities",
+      "file": "catalog/radiation/radiation.spx",
+      "size": 7176
+    },
+    {
+      "name": "illuminance",
+      "version": "1.0.0",
+      "description": "Light levels",
+      "author": "Solis OS",
+      "category": "Utilities",
+      "file": "catalog/illuminance/illuminance.spx",
+      "size": 7176
+    },
+    {
+      "name": "viscosity",
+      "version": "1.0.0",
+      "description": "Dynamic viscosity",
+      "author": "Solis OS",
+      "category": "Utilities",
+      "file": "catalog/viscosity/viscosity.spx",
+      "size": 7176
+    },
+    {
+      "name": "charge",
+      "version": "1.0.0",
+      "description": "Electric charge",
+      "author": "Solis OS",
+      "category": "Utilities",
+      "file": "catalog/charge/charge.spx",
+      "size": 7176
+    },
+    {
+      "name": "conductance",
+      "version": "1.0.0",
+      "description": "Electrical conductance",
+      "author": "Solis OS",
+      "category": "Utilities",
+      "file": "catalog/conductance/conductance.spx",
+      "size": 7176
+    },
+    {
+      "name": "bmi",
+      "version": "1.0.0",
+      "description": "Body mass index",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/bmi/bmi.spx",
+      "size": 8552
+    },
+    {
+      "name": "bmi_usa",
+      "version": "1.0.0",
+      "description": "Body mass index in lb/in",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/bmi_usa/bmi_usa.spx",
+      "size": 8552
+    },
+    {
+      "name": "bmr",
+      "version": "1.0.0",
+      "description": "Basal metabolic rate (Mifflin)",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/bmr/bmr.spx",
+      "size": 8480
+    },
+    {
+      "name": "calories",
+      "version": "1.0.0",
+      "description": "Daily calorie needs",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/calories/calories.spx",
+      "size": 8944
+    },
+    {
+      "name": "ideal_wt",
+      "version": "1.0.0",
+      "description": "Ideal body weight ranges",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/ideal_wt/ideal_wt.spx",
+      "size": 9392
+    },
+    {
+      "name": "body_fat",
+      "version": "1.0.0",
+      "description": "Body fat from tape measure",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/body_fat/body_fat.spx",
+      "size": 8976
+    },
+    {
+      "name": "water",
+      "version": "1.0.0",
+      "description": "Daily water intake",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/water/water.spx",
+      "size": 8656
+    },
+    {
+      "name": "loan",
+      "version": "1.0.0",
+      "description": "Monthly loan payment",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/loan/loan.spx",
+      "size": 10448
+    },
+    {
+      "name": "tip",
+      "version": "1.0.0",
+      "description": "Tip and bill split",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/tip/tip.spx",
+      "size": 9184
+    },
+    {
+      "name": "discount",
+      "version": "1.0.0",
+      "description": "Sale price and savings",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/discount/discount.spx",
+      "size": 9224
+    },
+    {
+      "name": "compound",
+      "version": "1.0.0",
+      "description": "Compound interest growth",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/compound/compound.spx",
+      "size": 9344
+    },
+    {
+      "name": "goal_save",
+      "version": "1.0.0",
+      "description": "Monthly saving needed",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/goal_save/goal_save.spx",
+      "size": 9304
+    },
+    {
+      "name": "mortgage",
+      "version": "1.0.0",
+      "description": "Mortgage payment and payoff",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/mortgage/mortgage.spx",
+      "size": 9384
+    },
+    {
+      "name": "apr",
+      "version": "1.0.0",
+      "description": "True cost of a loan",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/apr/apr.spx",
+      "size": 9352
+    },
+    {
+      "name": "percentage",
+      "version": "1.0.0",
+      "description": "Percent of, change and share",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/percentage/percentage.spx",
+      "size": 9376
+    },
+    {
+      "name": "ratio",
+      "version": "1.0.0",
+      "description": "Ratio and proportion",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/ratio/ratio.spx",
+      "size": 9696
+    },
+    {
+      "name": "triangle",
+      "version": "1.0.0",
+      "description": "Right triangle solver",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/triangle/triangle.spx",
+      "size": 9816
+    },
+    {
+      "name": "circle",
+      "version": "1.0.0",
+      "description": "Circle and sphere",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/circle/circle.spx",
+      "size": 10072
+    },
+    {
+      "name": "rectangle",
+      "version": "1.0.0",
+      "description": "Rectangle and box",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/rectangle/rectangle.spx",
+      "size": 10344
+    },
+    {
+      "name": "cylinder",
+      "version": "1.0.0",
+      "description": "Cylinder and cone",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/cylinder/cylinder.spx",
+      "size": 10392
+    },
+    {
+      "name": "quadratic",
+      "version": "1.0.0",
+      "description": "Roots of ax2+bx+c",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/quadratic/quadratic.spx",
+      "size": 10088
+    },
+    {
+      "name": "factorial",
+      "version": "1.0.0",
+      "description": "Factorial and combinations",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/factorial/factorial.spx",
+      "size": 9072
+    },
+    {
+      "name": "gcd_lcm",
+      "version": "1.0.0",
+      "description": "Greatest common divisor",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/gcd_lcm/gcd_lcm.spx",
+      "size": 8528
+    },
+    {
+      "name": "prime_check",
+      "version": "1.0.0",
+      "description": "Prime test and factor",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/prime_check/prime_check.spx",
+      "size": 9032
+    },
+    {
+      "name": "stats",
+      "version": "1.0.0",
+      "description": "Mean, median and range",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/stats/stats.spx",
+      "size": 10168
+    },
+    {
+      "name": "std_dev",
+      "version": "1.0.0",
+      "description": "Standard deviation",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/std_dev/std_dev.spx",
+      "size": 9704
+    },
+    {
+      "name": "permutation",
+      "version": "1.0.0",
+      "description": "Permutations and arrangements",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/permutation/permutation.spx",
+      "size": 8872
+    },
+    {
+      "name": "simple_int",
+      "version": "1.0.0",
+      "description": "Simple interest",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/simple_int/simple_int.spx",
+      "size": 9336
+    },
+    {
+      "name": "tax",
+      "version": "1.0.0",
+      "description": "Sales tax and VAT",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/tax/tax.spx",
+      "size": 9208
+    },
+    {
+      "name": "fuel_cost",
+      "version": "1.0.0",
+      "description": "Trip fuel cost",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/fuel_cost/fuel_cost.spx",
+      "size": 9472
+    },
+    {
+      "name": "trip_time",
+      "version": "1.0.0",
+      "description": "Distance, speed and time",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/trip_time/trip_time.spx",
+      "size": 9280
+    },
+    {
+      "name": "pace",
+      "version": "1.0.0",
+      "description": "Running pace",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/pace/pace.spx",
+      "size": 9048
+    },
+    {
+      "name": "ohms_law",
+      "version": "1.0.0",
+      "description": "Ohm's law",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/ohms_law/ohms_law.spx",
+      "size": 9520
+    },
+    {
+      "name": "volt_drop",
+      "version": "1.0.0",
+      "description": "Cable voltage drop",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/volt_drop/volt_drop.spx",
+      "size": 9520
+    },
+    {
+      "name": "v_divider",
+      "version": "1.0.0",
+      "description": "Resistor divider",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/v_divider/v_divider.spx",
+      "size": 9672
+    },
+    {
+      "name": "led_ohm",
+      "version": "1.0.0",
+      "description": "LED series resistor",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/led_ohm/led_ohm.spx",
+      "size": 9440
+    },
+    {
+      "name": "battery",
+      "version": "1.0.0",
+      "description": "Battery runtime",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/battery/battery.spx",
+      "size": 9304
+    },
+    {
+      "name": "bandwidth",
+      "version": "1.0.0",
+      "description": "Download time",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/bandwidth/bandwidth.spx",
+      "size": 9184
+    },
+    {
+      "name": "storage",
+      "version": "1.0.0",
+      "description": "Storage capacity maths",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/storage/storage.spx",
+      "size": 9296
+    },
+    {
+      "name": "aspect",
+      "version": "1.0.0",
+      "description": "Image and screen ratios",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/aspect/aspect.spx",
+      "size": 9120
+    },
+    {
+      "name": "ppi",
+      "version": "1.0.0",
+      "description": "Pixel density",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/ppi/ppi.spx",
+      "size": 9368
+    },
+    {
+      "name": "print_size",
+      "version": "1.0.0",
+      "description": "Print size from pixels",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/print_size/print_size.spx",
+      "size": 9248
+    },
+    {
+      "name": "depth_field",
+      "version": "1.0.0",
+      "description": "Depth of field",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/depth_field/depth_field.spx",
+      "size": 9632
+    },
+    {
+      "name": "exposure",
+      "version": "1.0.0",
+      "description": "Exposure value",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/exposure/exposure.spx",
+      "size": 9000
+    },
+    {
+      "name": "focal_crop",
+      "version": "1.0.0",
+      "description": "Crop factor maths",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/focal_crop/focal_crop.spx",
+      "size": 9064
+    },
+    {
+      "name": "dilution",
+      "version": "1.0.0",
+      "description": "Dilution calculator",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/dilution/dilution.spx",
+      "size": 9408
+    },
+    {
+      "name": "molarity",
+      "version": "1.0.0",
+      "description": "Molarity and mass",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/molarity/molarity.spx",
+      "size": 9504
+    },
+    {
+      "name": "percent_chg",
+      "version": "1.0.0",
+      "description": "Growth and change",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/percent_chg/percent_chg.spx",
+      "size": 9240
+    },
+    {
+      "name": "average",
+      "version": "1.0.0",
+      "description": "Weighted average",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/average/average.spx",
+      "size": 9504
+    },
+    {
+      "name": "grade",
+      "version": "1.0.0",
+      "description": "Grade and GPA",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/grade/grade.spx",
+      "size": 8816
+    },
+    {
+      "name": "age",
+      "version": "1.0.0",
+      "description": "Age in days and hours",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/age/age.spx",
+      "size": 8600
+    },
+    {
+      "name": "date_diff",
+      "version": "1.0.0",
+      "description": "Days between dates",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/date_diff/date_diff.spx",
+      "size": 9144
+    },
+    {
+      "name": "week_number",
+      "version": "1.0.0",
+      "description": "Week and day of year",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/week_number/week_number.spx",
+      "size": 9112
+    },
+    {
+      "name": "pregnancy",
+      "version": "1.0.0",
+      "description": "Due date and progress",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/pregnancy/pregnancy.spx",
+      "size": 9544
+    },
+    {
+      "name": "economy",
+      "version": "1.0.0",
+      "description": "MPG and L/100km",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/economy/economy.spx",
+      "size": 9152
+    },
+    {
+      "name": "ascii",
+      "version": "1.0.0",
+      "description": "ASCII codes 0-127",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/ascii/ascii.spx",
+      "size": 10368
+    },
+    {
+      "name": "ascii_high",
+      "version": "1.0.0",
+      "description": "ASCII codes 128-255",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/ascii_high/ascii_high.spx",
+      "size": 10560
+    },
+    {
+      "name": "primes",
+      "version": "1.0.0",
+      "description": "First 300 primes",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/primes/primes.spx",
+      "size": 14400
+    },
+    {
+      "name": "squares",
+      "version": "1.0.0",
+      "description": "Squares up to 200",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/squares/squares.spx",
+      "size": 12160
+    },
+    {
+      "name": "cubes",
+      "version": "1.0.0",
+      "description": "Cubes up to 100",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/cubes/cubes.spx",
+      "size": 9696
+    },
+    {
+      "name": "powers_2",
+      "version": "1.0.0",
+      "description": "Powers of two",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/powers_2/powers_2.spx",
+      "size": 9072
+    },
+    {
+      "name": "powers_3",
+      "version": "1.0.0",
+      "description": "Powers of three",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/powers_3/powers_3.spx",
+      "size": 8432
+    },
+    {
+      "name": "factorials",
+      "version": "1.0.0",
+      "description": "Factorials 0-20",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/factorials/factorials.spx",
+      "size": 7792
+    },
+    {
+      "name": "fibonacci",
+      "version": "1.0.0",
+      "description": "Fibonacci numbers",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/fibonacci/fibonacci.spx",
+      "size": 9856
+    },
+    {
+      "name": "roman",
+      "version": "1.0.0",
+      "description": "Roman numerals to 399",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/roman/roman.spx",
+      "size": 17680
+    },
+    {
+      "name": "fractions",
+      "version": "1.0.0",
+      "description": "Fractions as decimals",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/fractions/fractions.spx",
+      "size": 8752
+    },
+    {
+      "name": "times_1_6",
+      "version": "1.0.0",
+      "description": "Multiplication table 1-6",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/times_1_6/times_1_6.spx",
+      "size": 7648
+    },
+    {
+      "name": "times_7_12",
+      "version": "1.0.0",
+      "description": "Multiplication table 7-12",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/times_7_12/times_7_12.spx",
+      "size": 7680
+    },
+    {
+      "name": "trig_table",
+      "version": "1.0.0",
+      "description": "Sine, cosine, tangent",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/trig_table/trig_table.spx",
+      "size": 10352
+    },
+    {
+      "name": "si_prefixes",
+      "version": "1.0.0",
+      "description": "Metric prefixes",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/si_prefixes/si_prefixes.spx",
+      "size": 7936
+    },
+    {
+      "name": "greek",
+      "version": "1.0.0",
+      "description": "Greek alphabet",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/greek/greek.spx",
+      "size": 7776
+    },
+    {
+      "name": "nato",
+      "version": "1.0.0",
+      "description": "NATO phonetic alphabet",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/nato/nato.spx",
+      "size": 7840
+    },
+    {
+      "name": "morse",
+      "version": "1.0.0",
+      "description": "Morse code",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/morse/morse.spx",
+      "size": 8032
+    },
+    {
+      "name": "elements",
+      "version": "1.0.0",
+      "description": "Periodic table",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/elements/elements.spx",
+      "size": 11584
+    },
+    {
+      "name": "elem_p1",
+      "version": "1.0.0",
+      "description": "Period 1 elements",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/elem_p1/elem_p1.spx",
+      "size": 7296
+    },
+    {
+      "name": "elem_p2",
+      "version": "1.0.0",
+      "description": "Period 2 elements",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/elem_p2/elem_p2.spx",
+      "size": 7488
+    },
+    {
+      "name": "elem_p3",
+      "version": "1.0.0",
+      "description": "Period 3 elements",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/elem_p3/elem_p3.spx",
+      "size": 7520
+    },
+    {
+      "name": "elem_p4",
+      "version": "1.0.0",
+      "description": "Period 4 elements",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/elem_p4/elem_p4.spx",
+      "size": 7904
+    },
+    {
+      "name": "elem_p5",
+      "version": "1.0.0",
+      "description": "Period 5 elements",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/elem_p5/elem_p5.spx",
+      "size": 7904
+    },
+    {
+      "name": "elem_p6",
+      "version": "1.0.0",
+      "description": "Period 6 elements",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/elem_p6/elem_p6.spx",
+      "size": 8416
+    },
+    {
+      "name": "elem_p7",
+      "version": "1.0.0",
+      "description": "Period 7 elements",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/elem_p7/elem_p7.spx",
+      "size": 8416
+    },
+    {
+      "name": "planets",
+      "version": "1.0.0",
+      "description": "Solar system",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/planets/planets.spx",
+      "size": 7520
+    },
+    {
+      "name": "moons",
+      "version": "1.0.0",
+      "description": "Major moons",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/moons/moons.spx",
+      "size": 8016
+    },
+    {
+      "name": "zodiac",
+      "version": "1.0.0",
+      "description": "Western zodiac",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/zodiac/zodiac.spx",
+      "size": 7744
+    },
+    {
+      "name": "us_states",
+      "version": "1.0.0",
+      "description": "US states and capitals",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/us_states/us_states.spx",
+      "size": 9120
+    },
+    {
+      "name": "capitals",
+      "version": "1.0.0",
+      "description": "World capitals",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/capitals/capitals.spx",
+      "size": 9632
+    },
+    {
+      "name": "cap_europe",
+      "version": "1.0.0",
+      "description": "European capitals",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/cap_europe/cap_europe.spx",
+      "size": 8144
+    },
+    {
+      "name": "cap_asia",
+      "version": "1.0.0",
+      "description": "Asian capitals",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/cap_asia/cap_asia.spx",
+      "size": 7792
+    },
+    {
+      "name": "cap_africa",
+      "version": "1.0.0",
+      "description": "African capitals",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/cap_africa/cap_africa.spx",
+      "size": 7648
+    },
+    {
+      "name": "cap_america",
+      "version": "1.0.0",
+      "description": "American capitals",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/cap_america/cap_america.spx",
+      "size": 7680
+    },
+    {
+      "name": "resistor",
+      "version": "1.0.0",
+      "description": "Resistor colour code",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/resistor/resistor.spx",
+      "size": 7648
+    },
+    {
+      "name": "wire_gauge",
+      "version": "1.0.0",
+      "description": "AWG wire sizes",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/wire_gauge/wire_gauge.spx",
+      "size": 7840
+    },
+    {
+      "name": "paper_sizes",
+      "version": "1.0.0",
+      "description": "ISO paper sizes",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/paper_sizes/paper_sizes.spx",
+      "size": 7712
+    },
+    {
+      "name": "drill_sizes",
+      "version": "1.0.0",
+      "description": "Number drill sizes",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/drill_sizes/drill_sizes.spx",
+      "size": 8640
+    },
+    {
+      "name": "screw_sizes",
+      "version": "1.0.0",
+      "description": "Metric machine screws",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/screw_sizes/screw_sizes.spx",
+      "size": 7584
+    },
+    {
+      "name": "color_names",
+      "version": "1.0.0",
+      "description": "Hex colour names",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/color_names/color_names.spx",
+      "size": 8000
+    },
+    {
+      "name": "logic_gates",
+      "version": "1.0.0",
+      "description": "Logic gates",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/logic_gates/logic_gates.spx",
+      "size": 7504
+    },
+    {
+      "name": "html_ent",
+      "version": "1.0.0",
+      "description": "Common HTML entities",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/html_ent/html_ent.spx",
+      "size": 7760
+    },
+    {
+      "name": "unicode",
+      "version": "1.0.0",
+      "description": "Unicode ranges",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/unicode/unicode.spx",
+      "size": 7984
+    },
+    {
+      "name": "case_lab",
+      "version": "1.0.0",
+      "description": "Change letter case",
+      "author": "Solis OS",
+      "category": "Text",
+      "file": "catalog/case_lab/case_lab.spx",
+      "size": 7712
+    },
+    {
+      "name": "case_extra",
+      "version": "1.0.0",
+      "description": "More case tools",
+      "author": "Solis OS",
+      "category": "Text",
+      "file": "catalog/case_extra/case_extra.spx",
+      "size": 7552
+    },
+    {
+      "name": "line_tools",
+      "version": "1.0.0",
+      "description": "Sort, dedup and flip lines",
+      "author": "Solis OS",
+      "category": "Text",
+      "file": "catalog/line_tools/line_tools.spx",
+      "size": 9568
+    },
+    {
+      "name": "line_sort",
+      "version": "1.0.0",
+      "description": "Sort lines alphabetically",
+      "author": "Solis OS",
+      "category": "Text",
+      "file": "catalog/line_sort/line_sort.spx",
+      "size": 8480
+    },
+    {
+      "name": "line_clean",
+      "version": "1.0.0",
+      "description": "Tidy a list of lines",
+      "author": "Solis OS",
+      "category": "Text",
+      "file": "catalog/line_clean/line_clean.spx",
+      "size": 8512
+    },
+    {
+      "name": "reverse_lab",
+      "version": "1.0.0",
+      "description": "Reverse text and words",
+      "author": "Solis OS",
+      "category": "Text",
+      "file": "catalog/reverse_lab/reverse_lab.spx",
+      "size": 7712
+    },
+    {
+      "name": "word_flip",
+      "version": "1.0.0",
+      "description": "Flip word order",
+      "author": "Solis OS",
+      "category": "Text",
+      "file": "catalog/word_flip/word_flip.spx",
+      "size": 7232
+    },
+    {
+      "name": "whitespace",
+      "version": "1.0.0",
+      "description": "Clean up spacing",
+      "author": "Solis OS",
+      "category": "Text",
+      "file": "catalog/whitespace/whitespace.spx",
+      "size": 7424
+    },
+    {
+      "name": "cipher_lab",
+      "version": "1.0.0",
+      "description": "Classic ciphers",
+      "author": "Solis OS",
+      "category": "Text",
+      "file": "catalog/cipher_lab/cipher_lab.spx",
+      "size": 7232
+    },
+    {
+      "name": "rot13",
+      "version": "1.0.0",
+      "description": "Rotate letters by 13",
+      "author": "Solis OS",
+      "category": "Text",
+      "file": "catalog/rot13/rot13.spx",
+      "size": 6816
+    },
+    {
+      "name": "atbash",
+      "version": "1.0.0",
+      "description": "Mirror the alphabet",
+      "author": "Solis OS",
+      "category": "Text",
+      "file": "catalog/atbash/atbash.spx",
+      "size": 6816
+    },
+    {
+      "name": "morse_code",
+      "version": "1.0.0",
+      "description": "Text to Morse",
+      "author": "Solis OS",
+      "category": "Text",
+      "file": "catalog/morse_code/morse_code.spx",
+      "size": 7384
+    },
+    {
+      "name": "hex_dump",
+      "version": "1.0.0",
+      "description": "Bytes as hexadecimal",
+      "author": "Solis OS",
+      "category": "Text",
+      "file": "catalog/hex_dump/hex_dump.spx",
+      "size": 6896
+    },
+    {
+      "name": "binary_text",
+      "version": "1.0.0",
+      "description": "Bytes as bits",
+      "author": "Solis OS",
+      "category": "Text",
+      "file": "catalog/binary_text/binary_text.spx",
+      "size": 6896
+    },
+    {
+      "name": "slugify",
+      "version": "1.0.0",
+      "description": "URL friendly text",
+      "author": "Solis OS",
+      "category": "Text",
+      "file": "catalog/slugify/slugify.spx",
+      "size": 7040
+    },
+    {
+      "name": "filter",
+      "version": "1.0.0",
+      "description": "Keep or drop characters",
+      "author": "Solis OS",
+      "category": "Text",
+      "file": "catalog/filter/filter.spx",
+      "size": 7040
+    },
+    {
+      "name": "vowel_play",
+      "version": "1.0.0",
+      "description": "Vowel tools",
+      "author": "Solis OS",
+      "category": "Text",
+      "file": "catalog/vowel_play/vowel_play.spx",
+      "size": 6976
+    },
+    {
+      "name": "punctuation",
+      "version": "1.0.0",
+      "description": "Add or remove punctuation",
+      "author": "Solis OS",
+      "category": "Text",
+      "file": "catalog/punctuation/punctuation.spx",
+      "size": 7104
+    },
+    {
+      "name": "numbers",
+      "version": "1.0.0",
+      "description": "Number every line",
+      "author": "Solis OS",
+      "category": "Text",
+      "file": "catalog/numbers/numbers.spx",
+      "size": 7520
+    },
+    {
+      "name": "repeat_text",
+      "version": "1.0.0",
+      "description": "Duplicate and mirror",
+      "author": "Solis OS",
+      "category": "Text",
+      "file": "catalog/repeat_text/repeat_text.spx",
+      "size": 7104
+    },
+    {
+      "name": "sort_words",
+      "version": "1.0.0",
+      "description": "Sort words in a line",
+      "author": "Solis OS",
+      "category": "Text",
+      "file": "catalog/sort_words/sort_words.spx",
+      "size": 7776
+    },
+    {
+      "name": "current",
+      "version": "1.0.0",
+      "description": "Electric current",
+      "author": "Solis OS",
+      "category": "Utilities",
+      "file": "catalog/current/current.spx",
+      "size": 7176
+    },
+    {
+      "name": "voltage",
+      "version": "1.0.0",
+      "description": "Electric potential",
+      "author": "Solis OS",
+      "category": "Utilities",
+      "file": "catalog/voltage/voltage.spx",
+      "size": 7216
+    },
+    {
+      "name": "resistance",
+      "version": "1.0.0",
+      "description": "Electrical resistance",
+      "author": "Solis OS",
+      "category": "Utilities",
+      "file": "catalog/resistance/resistance.spx",
+      "size": 7160
+    },
+    {
+      "name": "capacitance",
+      "version": "1.0.0",
+      "description": "Capacitor values",
+      "author": "Solis OS",
+      "category": "Utilities",
+      "file": "catalog/capacitance/capacitance.spx",
+      "size": 7232
+    },
+    {
+      "name": "inductance",
+      "version": "1.0.0",
+      "description": "Coil values",
+      "author": "Solis OS",
+      "category": "Utilities",
+      "file": "catalog/inductance/inductance.spx",
+      "size": 7176
+    },
+    {
+      "name": "flow_rate",
+      "version": "1.0.0",
+      "description": "Volume flow",
+      "author": "Solis OS",
+      "category": "Utilities",
+      "file": "catalog/flow_rate/flow_rate.spx",
+      "size": 7256
+    },
+    {
+      "name": "cook_volume",
+      "version": "1.0.0",
+      "description": "Kitchen measures",
+      "author": "Solis OS",
+      "category": "Utilities",
+      "file": "catalog/cook_volume/cook_volume.spx",
+      "size": 7456
+    },
+    {
+      "name": "nautical",
+      "version": "1.0.0",
+      "description": "Distances at sea",
+      "author": "Solis OS",
+      "category": "Utilities",
+      "file": "catalog/nautical/nautical.spx",
+      "size": 7296
+    },
+    {
+      "name": "land_area",
+      "version": "1.0.0",
+      "description": "Land and property area",
+      "author": "Solis OS",
+      "category": "Utilities",
+      "file": "catalog/land_area/land_area.spx",
+      "size": 7352
+    },
+    {
+      "name": "barrel",
+      "version": "1.0.0",
+      "description": "Brewing and oil volumes",
+      "author": "Solis OS",
+      "category": "Utilities",
+      "file": "catalog/barrel/barrel.spx",
+      "size": 7376
+    },
+    {
+      "name": "troy_mass",
+      "version": "1.0.0",
+      "description": "Precious metals and gems",
+      "author": "Solis OS",
+      "category": "Utilities",
+      "file": "catalog/troy_mass/troy_mass.spx",
+      "size": 7360
+    },
+    {
+      "name": "long_time",
+      "version": "1.0.0",
+      "description": "Long durations",
+      "author": "Solis OS",
+      "category": "Utilities",
+      "file": "catalog/long_time/long_time.spx",
+      "size": 7400
+    },
+    {
+      "name": "speed_extra",
+      "version": "1.0.0",
+      "description": "Fast speeds",
+      "author": "Solis OS",
+      "category": "Utilities",
+      "file": "catalog/speed_extra/speed_extra.spx",
+      "size": 7296
+    },
+    {
+      "name": "accel",
+      "version": "1.0.0",
+      "description": "Acceleration",
+      "author": "Solis OS",
+      "category": "Utilities",
+      "file": "catalog/accel/accel.spx",
+      "size": 7160
+    },
+    {
+      "name": "type_sizes",
+      "version": "1.0.0",
+      "description": "Type and print sizes",
+      "author": "Solis OS",
+      "category": "Utilities",
+      "file": "catalog/type_sizes/type_sizes.spx",
+      "size": 7256
+    },
+    {
+      "name": "heat_cond",
+      "version": "1.0.0",
+      "description": "Thermal conductivity",
+      "author": "Solis OS",
+      "category": "Utilities",
+      "file": "catalog/heat_cond/heat_cond.spx",
+      "size": 7160
+    },
+    {
+      "name": "guess_10",
+      "version": "1.0.0",
+      "description": "Guess a number 1-10",
+      "author": "Solis OS",
+      "category": "Games",
+      "file": "catalog/guess_10/guess_10.spx",
+      "size": 17976
+    },
+    {
+      "name": "guess_100",
+      "version": "1.0.0",
+      "description": "Guess a number 1-100",
+      "author": "Solis OS",
+      "category": "Games",
+      "file": "catalog/guess_100/guess_100.spx",
+      "size": 17976
+    },
+    {
+      "name": "guess_1000",
+      "version": "1.0.0",
+      "description": "Guess a number 1-1000",
+      "author": "Solis OS",
+      "category": "Games",
+      "file": "catalog/guess_1000/guess_1000.spx",
+      "size": 17976
+    },
+    {
+      "name": "rock_paper",
+      "version": "1.0.0",
+      "description": "Rock, paper, scissors",
+      "author": "Solis OS",
+      "category": "Games",
+      "file": "catalog/rock_paper/rock_paper.spx",
+      "size": 17968
+    },
+    {
+      "name": "dice_d4",
+      "version": "1.0.0",
+      "description": "Four sided die",
+      "author": "Solis OS",
+      "category": "Games",
+      "file": "catalog/dice_d4/dice_d4.spx",
+      "size": 17976
+    },
+    {
+      "name": "dice_d6",
+      "version": "1.0.0",
+      "description": "Six sided die",
+      "author": "Solis OS",
+      "category": "Games",
+      "file": "catalog/dice_d6/dice_d6.spx",
+      "size": 17976
+    },
+    {
+      "name": "dice_d8",
+      "version": "1.0.0",
+      "description": "Eight sided die",
+      "author": "Solis OS",
+      "category": "Games",
+      "file": "catalog/dice_d8/dice_d8.spx",
+      "size": 17976
+    },
+    {
+      "name": "dice_d10",
+      "version": "1.0.0",
+      "description": "Ten sided die",
+      "author": "Solis OS",
+      "category": "Games",
+      "file": "catalog/dice_d10/dice_d10.spx",
+      "size": 17984
+    },
+    {
+      "name": "dice_d12",
+      "version": "1.0.0",
+      "description": "Twelve sided die",
+      "author": "Solis OS",
+      "category": "Games",
+      "file": "catalog/dice_d12/dice_d12.spx",
+      "size": 17984
+    },
+    {
+      "name": "dice_d20",
+      "version": "1.0.0",
+      "description": "Twenty sided die",
+      "author": "Solis OS",
+      "category": "Games",
+      "file": "catalog/dice_d20/dice_d20.spx",
+      "size": 17984
+    },
+    {
+      "name": "dice_d100",
+      "version": "1.0.0",
+      "description": "Percentile die",
+      "author": "Solis OS",
+      "category": "Games",
+      "file": "catalog/dice_d100/dice_d100.spx",
+      "size": 17984
+    },
+    {
+      "name": "dice_2d6",
+      "version": "1.0.0",
+      "description": "2 six sided dice",
+      "author": "Solis OS",
+      "category": "Games",
+      "file": "catalog/dice_2d6/dice_2d6.spx",
+      "size": 17984
+    },
+    {
+      "name": "dice_3d6",
+      "version": "1.0.0",
+      "description": "3 six sided dice",
+      "author": "Solis OS",
+      "category": "Games",
+      "file": "catalog/dice_3d6/dice_3d6.spx",
+      "size": 17984
+    },
+    {
+      "name": "dice_4d6",
+      "version": "1.0.0",
+      "description": "4 six sided dice",
+      "author": "Solis OS",
+      "category": "Games",
+      "file": "catalog/dice_4d6/dice_4d6.spx",
+      "size": 17984
+    },
+    {
+      "name": "dice_5d6",
+      "version": "1.0.0",
+      "description": "5 six sided dice",
+      "author": "Solis OS",
+      "category": "Games",
+      "file": "catalog/dice_5d6/dice_5d6.spx",
+      "size": 17984
+    },
+    {
+      "name": "tic_tac_toe",
+      "version": "1.0.0",
+      "description": "Noughts and crosses",
+      "author": "Solis OS",
+      "category": "Games",
+      "file": "catalog/tic_tac_toe/tic_tac_toe.spx",
+      "size": 17984
+    },
+    {
+      "name": "2048",
+      "version": "1.0.0",
+      "description": "Slide and merge tiles",
+      "author": "Solis OS",
+      "category": "Games",
+      "file": "catalog/2048/2048.spx",
+      "size": 17960
+    },
+    {
+      "name": "life",
+      "version": "1.0.0",
+      "description": "Conway's game of life",
+      "author": "Solis OS",
+      "category": "Games",
+      "file": "catalog/life/life.spx",
+      "size": 17976
+    },
+    {
+      "name": "life_glider",
+      "version": "1.0.0",
+      "description": "Conway's game of life",
+      "author": "Solis OS",
+      "category": "Games",
+      "file": "catalog/life_glider/life_glider.spx",
+      "size": 17976
+    },
+    {
+      "name": "stopwatch",
+      "version": "1.0.0",
+      "description": "Count up with laps",
+      "author": "Solis OS",
+      "category": "Utilities",
+      "file": "catalog/stopwatch/stopwatch.spx",
+      "size": 15152
+    },
+    {
+      "name": "lap_timer",
+      "version": "1.0.0",
+      "description": "Stopwatch with lap times",
+      "author": "Solis OS",
+      "category": "Utilities",
+      "file": "catalog/lap_timer/lap_timer.spx",
+      "size": 15152
+    },
+    {
+      "name": "timer",
+      "version": "1.0.0",
+      "description": "Countdown timer",
+      "author": "Solis OS",
+      "category": "Utilities",
+      "file": "catalog/timer/timer.spx",
+      "size": 15152
+    },
+    {
+      "name": "countdown",
+      "version": "1.0.0",
+      "description": "Kitchen countdown",
+      "author": "Solis OS",
+      "category": "Utilities",
+      "file": "catalog/countdown/countdown.spx",
+      "size": 15152
+    },
+    {
+      "name": "world_clock",
+      "version": "1.0.0",
+      "description": "Time around the world",
+      "author": "Solis OS",
+      "category": "Utilities",
+      "file": "catalog/world_clock/world_clock.spx",
+      "size": 15152
+    },
+    {
+      "name": "world_times",
+      "version": "1.0.0",
+      "description": "More world time zones",
+      "author": "Solis OS",
+      "category": "Utilities",
+      "file": "catalog/world_times/world_times.spx",
+      "size": 15152
+    },
+    {
+      "name": "calendar",
+      "version": "1.0.0",
+      "description": "Month view calendar",
+      "author": "Solis OS",
+      "category": "Utilities",
+      "file": "catalog/calendar/calendar.spx",
+      "size": 15152
+    },
+    {
+      "name": "month_view",
+      "version": "1.0.0",
+      "description": "A month at a glance",
+      "author": "Solis OS",
+      "category": "Utilities",
+      "file": "catalog/month_view/month_view.spx",
+      "size": 15152
+    },
+    {
+      "name": "date_facts",
+      "version": "1.0.0",
+      "description": "Facts about a date",
+      "author": "Solis OS",
+      "category": "Utilities",
+      "file": "catalog/date_facts/date_facts.spx",
+      "size": 15152
+    },
+    {
+      "name": "day_of_week",
+      "version": "1.0.0",
+      "description": "What day was that",
+      "author": "Solis OS",
+      "category": "Utilities",
+      "file": "catalog/day_of_week/day_of_week.spx",
+      "size": 15152
+    },
+    {
+      "name": "times_2",
+      "version": "1.0.0",
+      "description": "The 2 times table",
+      "author": "Solis OS",
+      "category": "Quiz",
+      "file": "catalog/times_2/times_2.spx",
+      "size": 8224
+    },
+    {
+      "name": "times_3",
+      "version": "1.0.0",
+      "description": "The 3 times table",
+      "author": "Solis OS",
+      "category": "Quiz",
+      "file": "catalog/times_3/times_3.spx",
+      "size": 8256
+    },
+    {
+      "name": "times_4",
+      "version": "1.0.0",
+      "description": "The 4 times table",
+      "author": "Solis OS",
+      "category": "Quiz",
+      "file": "catalog/times_4/times_4.spx",
+      "size": 8288
+    },
+    {
+      "name": "times_5",
+      "version": "1.0.0",
+      "description": "The 5 times table",
+      "author": "Solis OS",
+      "category": "Quiz",
+      "file": "catalog/times_5/times_5.spx",
+      "size": 8256
+    },
+    {
+      "name": "times_6",
+      "version": "1.0.0",
+      "description": "The 6 times table",
+      "author": "Solis OS",
+      "category": "Quiz",
+      "file": "catalog/times_6/times_6.spx",
+      "size": 8288
+    },
+    {
+      "name": "times_7",
+      "version": "1.0.0",
+      "description": "The 7 times table",
+      "author": "Solis OS",
+      "category": "Quiz",
+      "file": "catalog/times_7/times_7.spx",
+      "size": 8320
+    },
+    {
+      "name": "times_8",
+      "version": "1.0.0",
+      "description": "The 8 times table",
+      "author": "Solis OS",
+      "category": "Quiz",
+      "file": "catalog/times_8/times_8.spx",
+      "size": 8320
+    },
+    {
+      "name": "times_9",
+      "version": "1.0.0",
+      "description": "The 9 times table",
+      "author": "Solis OS",
+      "category": "Quiz",
+      "file": "catalog/times_9/times_9.spx",
+      "size": 8288
+    },
+    {
+      "name": "times_10",
+      "version": "1.0.0",
+      "description": "The 10 times table",
+      "author": "Solis OS",
+      "category": "Quiz",
+      "file": "catalog/times_10/times_10.spx",
+      "size": 8288
+    },
+    {
+      "name": "times_11",
+      "version": "1.0.0",
+      "description": "The 11 times table",
+      "author": "Solis OS",
+      "category": "Quiz",
+      "file": "catalog/times_11/times_11.spx",
+      "size": 8288
+    },
+    {
+      "name": "times_12",
+      "version": "1.0.0",
+      "description": "The 12 times table",
+      "author": "Solis OS",
+      "category": "Quiz",
+      "file": "catalog/times_12/times_12.spx",
+      "size": 8352
+    },
+    {
+      "name": "add_10",
+      "version": "1.0.0",
+      "description": "Addition within ten",
+      "author": "Solis OS",
+      "category": "Quiz",
+      "file": "catalog/add_10/add_10.spx",
+      "size": 8192
+    },
+    {
+      "name": "add_20",
+      "version": "1.0.0",
+      "description": "Addition within twenty",
+      "author": "Solis OS",
+      "category": "Quiz",
+      "file": "catalog/add_20/add_20.spx",
+      "size": 8256
+    },
+    {
+      "name": "add_100",
+      "version": "1.0.0",
+      "description": "Two digit addition",
+      "author": "Solis OS",
+      "category": "Quiz",
+      "file": "catalog/add_100/add_100.spx",
+      "size": 8288
+    },
+    {
+      "name": "sub_10",
+      "version": "1.0.0",
+      "description": "Subtraction within ten",
+      "author": "Solis OS",
+      "category": "Quiz",
+      "file": "catalog/sub_10/sub_10.spx",
+      "size": 8160
+    },
+    {
+      "name": "sub_100",
+      "version": "1.0.0",
+      "description": "Two digit subtraction",
+      "author": "Solis OS",
+      "category": "Quiz",
+      "file": "catalog/sub_100/sub_100.spx",
+      "size": 8288
+    },
+    {
+      "name": "div_easy",
+      "version": "1.0.0",
+      "description": "Division facts",
+      "author": "Solis OS",
+      "category": "Quiz",
+      "file": "catalog/div_easy/div_easy.spx",
+      "size": 8224
+    },
+    {
+      "name": "div_hard",
+      "version": "1.0.0",
+      "description": "Division facts",
+      "author": "Solis OS",
+      "category": "Quiz",
+      "file": "catalog/div_hard/div_hard.spx",
+      "size": 8224
+    },
+    {
+      "name": "doubles",
+      "version": "1.0.0",
+      "description": "Double the number",
+      "author": "Solis OS",
+      "category": "Quiz",
+      "file": "catalog/doubles/doubles.spx",
+      "size": 8256
+    },
+    {
+      "name": "halves",
+      "version": "1.0.0",
+      "description": "Half the number",
+      "author": "Solis OS",
+      "category": "Quiz",
+      "file": "catalog/halves/halves.spx",
+      "size": 8256
+    },
+    {
+      "name": "squares_q",
+      "version": "1.0.0",
+      "description": "Square numbers",
+      "author": "Solis OS",
+      "category": "Quiz",
+      "file": "catalog/squares_q/squares_q.spx",
+      "size": 8352
+    },
+    {
+      "name": "percent_q",
+      "version": "1.0.0",
+      "description": "Percent of a number",
+      "author": "Solis OS",
+      "category": "Quiz",
+      "file": "catalog/percent_q/percent_q.spx",
+      "size": 8288
+    },
+    {
+      "name": "rounding",
+      "version": "1.0.0",
+      "description": "Round to the nearest ten",
+      "author": "Solis OS",
+      "category": "Quiz",
+      "file": "catalog/rounding/rounding.spx",
+      "size": 8352
+    },
+    {
+      "name": "gcd_quiz",
+      "version": "1.0.0",
+      "description": "Greatest common divisor",
+      "author": "Solis OS",
+      "category": "Quiz",
+      "file": "catalog/gcd_quiz/gcd_quiz.spx",
+      "size": 8288
+    },
+    {
+      "name": "roman_q",
+      "version": "1.0.0",
+      "description": "Read Roman numerals",
+      "author": "Solis OS",
+      "category": "Quiz",
+      "file": "catalog/roman_q/roman_q.spx",
+      "size": 8384
+    },
+    {
+      "name": "binary_q",
+      "version": "1.0.0",
+      "description": "Read binary numbers",
+      "author": "Solis OS",
+      "category": "Quiz",
+      "file": "catalog/binary_q/binary_q.spx",
+      "size": 8384
+    },
+    {
+      "name": "prime_quiz",
+      "version": "1.0.0",
+      "description": "Spot the prime number",
+      "author": "Solis OS",
+      "category": "Quiz",
+      "file": "catalog/prime_quiz/prime_quiz.spx",
+      "size": 8192
+    },
+    {
+      "name": "frac_quiz",
+      "version": "1.0.0",
+      "description": "Fraction to percent",
+      "author": "Solis OS",
+      "category": "Quiz",
+      "file": "catalog/frac_quiz/frac_quiz.spx",
+      "size": 8320
+    },
+    {
+      "name": "time_math",
+      "version": "1.0.0",
+      "description": "Convert time units",
+      "author": "Solis OS",
+      "category": "Quiz",
+      "file": "catalog/time_math/time_math.spx",
+      "size": 8512
+    },
+    {
+      "name": "money_math",
+      "version": "1.0.0",
+      "description": "Percent of an amount",
+      "author": "Solis OS",
+      "category": "Quiz",
+      "file": "catalog/money_math/money_math.spx",
+      "size": 8320
+    },
+    {
+      "name": "capitals_eu",
+      "version": "1.0.0",
+      "description": "European capitals",
+      "author": "Solis OS",
+      "category": "Quiz",
+      "file": "catalog/capitals_eu/capitals_eu.spx",
+      "size": 8128
+    },
+    {
+      "name": "capitals_na",
+      "version": "1.0.0",
+      "description": "North American capitals",
+      "author": "Solis OS",
+      "category": "Quiz",
+      "file": "catalog/capitals_na/capitals_na.spx",
+      "size": 8192
+    },
+    {
+      "name": "capitals_sa",
+      "version": "1.0.0",
+      "description": "South American capitals",
+      "author": "Solis OS",
+      "category": "Quiz",
+      "file": "catalog/capitals_sa/capitals_sa.spx",
+      "size": 8192
+    },
+    {
+      "name": "capitals_af",
+      "version": "1.0.0",
+      "description": "African capitals",
+      "author": "Solis OS",
+      "category": "Quiz",
+      "file": "catalog/capitals_af/capitals_af.spx",
+      "size": 8160
+    },
+    {
+      "name": "capitals_as",
+      "version": "1.0.0",
+      "description": "Asian capitals",
+      "author": "Solis OS",
+      "category": "Quiz",
+      "file": "catalog/capitals_as/capitals_as.spx",
+      "size": 8160
+    },
+    {
+      "name": "capitals_oc",
+      "version": "1.0.0",
+      "description": "Oceanian capitals",
+      "author": "Solis OS",
+      "category": "Quiz",
+      "file": "catalog/capitals_oc/capitals_oc.spx",
+      "size": 8160
+    },
+    {
+      "name": "countries",
+      "version": "1.0.0",
+      "description": "Which continent",
+      "author": "Solis OS",
+      "category": "Quiz",
+      "file": "catalog/countries/countries.spx",
+      "size": 7904
+    },
+    {
+      "name": "rivers",
+      "version": "1.0.0",
+      "description": "Rivers of the world",
+      "author": "Solis OS",
+      "category": "Quiz",
+      "file": "catalog/rivers/rivers.spx",
+      "size": 7936
+    },
+    {
+      "name": "mountains",
+      "version": "1.0.0",
+      "description": "The seven summits",
+      "author": "Solis OS",
+      "category": "Quiz",
+      "file": "catalog/mountains/mountains.spx",
+      "size": 7936
+    },
+    {
+      "name": "oceans",
+      "version": "1.0.0",
+      "description": "Oceans and seas",
+      "author": "Solis OS",
+      "category": "Quiz",
+      "file": "catalog/oceans/oceans.spx",
+      "size": 8064
+    },
+    {
+      "name": "islands",
+      "version": "1.0.0",
+      "description": "Largest islands",
+      "author": "Solis OS",
+      "category": "Quiz",
+      "file": "catalog/islands/islands.spx",
+      "size": 8000
+    },
+    {
+      "name": "state_caps",
+      "version": "1.0.0",
+      "description": "US state capitals",
+      "author": "Solis OS",
+      "category": "Quiz",
+      "file": "catalog/state_caps/state_caps.spx",
+      "size": 8192
+    },
+    {
+      "name": "uk_cities",
+      "version": "1.0.0",
+      "description": "Cities of the UK",
+      "author": "Solis OS",
+      "category": "Quiz",
+      "file": "catalog/uk_cities/uk_cities.spx",
+      "size": 7904
+    },
+    {
+      "name": "currencies",
+      "version": "1.0.0",
+      "description": "World currencies",
+      "author": "Solis OS",
+      "category": "Quiz",
+      "file": "catalog/currencies/currencies.spx",
+      "size": 8032
+    },
+    {
+      "name": "iso_codes",
+      "version": "1.0.0",
+      "description": "ISO country codes",
+      "author": "Solis OS",
+      "category": "Quiz",
+      "file": "catalog/iso_codes/iso_codes.spx",
+      "size": 8032
+    },
+    {
+      "name": "landmarks",
+      "version": "1.0.0",
+      "description": "Famous landmarks",
+      "author": "Solis OS",
+      "category": "Quiz",
+      "file": "catalog/landmarks/landmarks.spx",
+      "size": 8096
+    },
+    {
+      "name": "elements_q",
+      "version": "1.0.0",
+      "description": "Chemical symbols",
+      "author": "Solis OS",
+      "category": "Quiz",
+      "file": "catalog/elements_q/elements_q.spx",
+      "size": 8064
+    },
+    {
+      "name": "elements_2",
+      "version": "1.0.0",
+      "description": "More chemical symbols",
+      "author": "Solis OS",
+      "category": "Quiz",
+      "file": "catalog/elements_2/elements_2.spx",
+      "size": 8064
+    },
+    {
+      "name": "planets_q",
+      "version": "1.0.0",
+      "description": "The solar system",
+      "author": "Solis OS",
+      "category": "Quiz",
+      "file": "catalog/planets_q/planets_q.spx",
+      "size": 7968
+    },
+    {
+      "name": "space_q",
+      "version": "1.0.0",
+      "description": "Space facts",
+      "author": "Solis OS",
+      "category": "Quiz",
+      "file": "catalog/space_q/space_q.spx",
+      "size": 8128
+    },
+    {
+      "name": "human_body",
+      "version": "1.0.0",
+      "description": "The human body",
+      "author": "Solis OS",
+      "category": "Quiz",
+      "file": "catalog/human_body/human_body.spx",
+      "size": 8032
+    },
+    {
+      "name": "biology",
+      "version": "1.0.0",
+      "description": "Cells and life",
+      "author": "Solis OS",
+      "category": "Quiz",
+      "file": "catalog/biology/biology.spx",
+      "size": 8128
+    },
+    {
+      "name": "physics",
+      "version": "1.0.0",
+      "description": "Units of physics",
+      "author": "Solis OS",
+      "category": "Quiz",
+      "file": "catalog/physics/physics.spx",
+      "size": 7968
+    },
+    {
+      "name": "chemistry",
+      "version": "1.0.0",
+      "description": "Common formulas",
+      "author": "Solis OS",
+      "category": "Quiz",
+      "file": "catalog/chemistry/chemistry.spx",
+      "size": 7968
+    },
+    {
+      "name": "animals",
+      "version": "1.0.0",
+      "description": "Animal records",
+      "author": "Solis OS",
+      "category": "Quiz",
+      "file": "catalog/animals/animals.spx",
+      "size": 8096
+    },
+    {
+      "name": "weather",
+      "version": "1.0.0",
+      "description": "Weather tools",
+      "author": "Solis OS",
+      "category": "Quiz",
+      "file": "catalog/weather/weather.spx",
+      "size": 8032
+    },
+    {
+      "name": "ancient",
+      "version": "1.0.0",
+      "description": "Ancient wonders",
+      "author": "Solis OS",
+      "category": "Quiz",
+      "file": "catalog/ancient/ancient.spx",
+      "size": 8072
+    },
+    {
+      "name": "us_history",
+      "version": "1.0.0",
+      "description": "US history",
+      "author": "Solis OS",
+      "category": "Quiz",
+      "file": "catalog/us_history/us_history.spx",
+      "size": 8064
+    },
+    {
+      "name": "world_wars",
+      "version": "1.0.0",
+      "description": "The world wars",
+      "author": "Solis OS",
+      "category": "Quiz",
+      "file": "catalog/world_wars/world_wars.spx",
+      "size": 8000
+    },
+    {
+      "name": "explorers",
+      "version": "1.0.0",
+      "description": "Age of discovery",
+      "author": "Solis OS",
+      "category": "Quiz",
+      "file": "catalog/explorers/explorers.spx",
+      "size": 8128
+    },
+    {
+      "name": "inventions",
+      "version": "1.0.0",
+      "description": "Inventions and inventors",
+      "author": "Solis OS",
+      "category": "Quiz",
+      "file": "catalog/inventions/inventions.spx",
+      "size": 8064
+    },
+    {
+      "name": "space_race",
+      "version": "1.0.0",
+      "description": "The space race",
+      "author": "Solis OS",
+      "category": "Quiz",
+      "file": "catalog/space_race/space_race.spx",
+      "size": 8064
+    },
+    {
+      "name": "renaissance",
+      "version": "1.0.0",
+      "description": "The Renaissance",
+      "author": "Solis OS",
+      "category": "Quiz",
+      "file": "catalog/renaissance/renaissance.spx",
+      "size": 8096
+    },
+    {
+      "name": "20th_cent",
+      "version": "1.0.0",
+      "description": "The 20th century",
+      "author": "Solis OS",
+      "category": "Quiz",
+      "file": "catalog/20th_cent/20th_cent.spx",
+      "size": 8000
+    },
+    {
+      "name": "synonyms",
+      "version": "1.0.0",
+      "description": "Words with the same meaning",
+      "author": "Solis OS",
+      "category": "Quiz",
+      "file": "catalog/synonyms/synonyms.spx",
+      "size": 8064
+    },
+    {
+      "name": "antonyms",
+      "version": "1.0.0",
+      "description": "Words with opposite meaning",
+      "author": "Solis OS",
+      "category": "Quiz",
+      "file": "catalog/antonyms/antonyms.spx",
+      "size": 8064
+    },
+    {
+      "name": "prefixes",
+      "version": "1.0.0",
+      "description": "Word prefixes",
+      "author": "Solis OS",
+      "category": "Quiz",
+      "file": "catalog/prefixes/prefixes.spx",
+      "size": 8000
+    },
+    {
+      "name": "suffixes",
+      "version": "1.0.0",
+      "description": "Word suffixes",
+      "author": "Solis OS",
+      "category": "Quiz",
+      "file": "catalog/suffixes/suffixes.spx",
+      "size": 8032
+    },
+    {
+      "name": "roots",
+      "version": "1.0.0",
+      "description": "Greek and Latin roots",
+      "author": "Solis OS",
+      "category": "Quiz",
+      "file": "catalog/roots/roots.spx",
+      "size": 7968
+    },
+    {
+      "name": "parts_spch",
+      "version": "1.0.0",
+      "description": "Parts of speech",
+      "author": "Solis OS",
+      "category": "Quiz",
+      "file": "catalog/parts_spch/parts_spch.spx",
+      "size": 8096
+    },
+    {
+      "name": "plurals",
+      "version": "1.0.0",
+      "description": "Irregular plurals",
+      "author": "Solis OS",
+      "category": "Quiz",
+      "file": "catalog/plurals/plurals.spx",
+      "size": 8064
+    },
+    {
+      "name": "homophones",
+      "version": "1.0.0",
+      "description": "Sound alike words",
+      "author": "Solis OS",
+      "category": "Quiz",
+      "file": "catalog/homophones/homophones.spx",
+      "size": 8000
+    },
+    {
+      "name": "painters",
+      "version": "1.0.0",
+      "description": "Famous paintings",
+      "author": "Solis OS",
+      "category": "Quiz",
+      "file": "catalog/painters/painters.spx",
+      "size": 8064
+    },
+    {
+      "name": "composers",
+      "version": "1.0.0",
+      "description": "Classical composers",
+      "author": "Solis OS",
+      "category": "Quiz",
+      "file": "catalog/composers/composers.spx",
+      "size": 8032
+    },
+    {
+      "name": "books",
+      "version": "1.0.0",
+      "description": "Famous books",
+      "author": "Solis OS",
+      "category": "Quiz",
+      "file": "catalog/books/books.spx",
+      "size": 8064
+    },
+    {
+      "name": "music_q",
+      "version": "1.0.0",
+      "description": "Music theory",
+      "author": "Solis OS",
+      "category": "Quiz",
+      "file": "catalog/music_q/music_q.spx",
+      "size": 8096
+    },
+    {
+      "name": "architect",
+      "version": "1.0.0",
+      "description": "Architecture",
+      "author": "Solis OS",
+      "category": "Quiz",
+      "file": "catalog/architect/architect.spx",
+      "size": 8128
+    },
+    {
+      "name": "film",
+      "version": "1.0.0",
+      "description": "Film firsts",
+      "author": "Solis OS",
+      "category": "Quiz",
+      "file": "catalog/film/film.spx",
+      "size": 8128
+    },
+    {
+      "name": "computers",
+      "version": "1.0.0",
+      "description": "Computer parts",
+      "author": "Solis OS",
+      "category": "Quiz",
+      "file": "catalog/computers/computers.spx",
+      "size": 8096
+    },
+    {
+      "name": "bits_quiz",
+      "version": "1.0.0",
+      "description": "Binary and bytes",
+      "author": "Solis OS",
+      "category": "Quiz",
+      "file": "catalog/bits_quiz/bits_quiz.spx",
+      "size": 8000
+    },
+    {
+      "name": "web_q",
+      "version": "1.0.0",
+      "description": "The web",
+      "author": "Solis OS",
+      "category": "Quiz",
+      "file": "catalog/web_q/web_q.spx",
+      "size": 8064
+    },
+    {
+      "name": "programming",
+      "version": "1.0.0",
+      "description": "Programming basics",
+      "author": "Solis OS",
+      "category": "Quiz",
+      "file": "catalog/programming/programming.spx",
+      "size": 8128
+    },
+    {
+      "name": "os_quiz",
+      "version": "1.0.0",
+      "description": "Operating systems",
+      "author": "Solis OS",
+      "category": "Quiz",
+      "file": "catalog/os_quiz/os_quiz.spx",
+      "size": 8128
+    },
+    {
+      "name": "networking",
+      "version": "1.0.0",
+      "description": "Networks",
+      "author": "Solis OS",
+      "category": "Quiz",
+      "file": "catalog/networking/networking.spx",
+      "size": 8160
+    },
+    {
+      "name": "security",
+      "version": "1.0.0",
+      "description": "Computer security",
+      "author": "Solis OS",
+      "category": "Quiz",
+      "file": "catalog/security/security.spx",
+      "size": 8192
+    },
+    {
+      "name": "storage_q",
+      "version": "1.0.0",
+      "description": "Data storage",
+      "author": "Solis OS",
+      "category": "Quiz",
+      "file": "catalog/storage_q/storage_q.spx",
+      "size": 8160
+    },
+    {
+      "name": "olympics",
+      "version": "1.0.0",
+      "description": "The Olympics",
+      "author": "Solis OS",
+      "category": "Quiz",
+      "file": "catalog/olympics/olympics.spx",
+      "size": 8096
+    },
+    {
+      "name": "football",
+      "version": "1.0.0",
+      "description": "Association football",
+      "author": "Solis OS",
+      "category": "Quiz",
+      "file": "catalog/football/football.spx",
+      "size": 8128
+    },
+    {
+      "name": "tennis",
+      "version": "1.0.0",
+      "description": "Tennis",
+      "author": "Solis OS",
+      "category": "Quiz",
+      "file": "catalog/tennis/tennis.spx",
+      "size": 8032
+    },
+    {
+      "name": "chess_q",
+      "version": "1.0.0",
+      "description": "Chess",
+      "author": "Solis OS",
+      "category": "Quiz",
+      "file": "catalog/chess_q/chess_q.spx",
+      "size": 8032
+    },
+    {
+      "name": "cook_facts",
+      "version": "1.0.0",
+      "description": "Cooking facts",
+      "author": "Solis OS",
+      "category": "Quiz",
+      "file": "catalog/cook_facts/cook_facts.spx",
+      "size": 8064
+    },
+    {
+      "name": "herbs",
+      "version": "1.0.0",
+      "description": "Herbs and pairing",
+      "author": "Solis OS",
+      "category": "Quiz",
+      "file": "catalog/herbs/herbs.spx",
+      "size": 8000
+    },
+    {
+      "name": "cheeses",
+      "version": "1.0.0",
+      "description": "Cheese origins",
+      "author": "Solis OS",
+      "category": "Quiz",
+      "file": "catalog/cheeses/cheeses.spx",
+      "size": 8032
+    },
+    {
+      "name": "coffee_q",
+      "version": "1.0.0",
+      "description": "Coffee",
+      "author": "Solis OS",
+      "category": "Quiz",
+      "file": "catalog/coffee_q/coffee_q.spx",
+      "size": 8128
+    },
+    {
+      "name": "times_13",
+      "version": "1.0.0",
+      "description": "The 13 times table",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/times_13/times_13.spx",
+      "size": 7456
+    },
+    {
+      "name": "times_14",
+      "version": "1.0.0",
+      "description": "The 14 times table",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/times_14/times_14.spx",
+      "size": 7456
+    },
+    {
+      "name": "times_15",
+      "version": "1.0.0",
+      "description": "The 15 times table",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/times_15/times_15.spx",
+      "size": 7456
+    },
+    {
+      "name": "times_16",
+      "version": "1.0.0",
+      "description": "The 16 times table",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/times_16/times_16.spx",
+      "size": 7456
+    },
+    {
+      "name": "times_17",
+      "version": "1.0.0",
+      "description": "The 17 times table",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/times_17/times_17.spx",
+      "size": 7456
+    },
+    {
+      "name": "times_18",
+      "version": "1.0.0",
+      "description": "The 18 times table",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/times_18/times_18.spx",
+      "size": 7456
+    },
+    {
+      "name": "times_19",
+      "version": "1.0.0",
+      "description": "The 19 times table",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/times_19/times_19.spx",
+      "size": 7456
+    },
+    {
+      "name": "times_20",
+      "version": "1.0.0",
+      "description": "The 20 times table",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/times_20/times_20.spx",
+      "size": 7456
+    },
+    {
+      "name": "squares_2",
+      "version": "1.0.0",
+      "description": "Squares from 201 to 400",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/squares_2/squares_2.spx",
+      "size": 12480
+    },
+    {
+      "name": "cubes_2",
+      "version": "1.0.0",
+      "description": "Cubes from 101 to 200",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/cubes_2/cubes_2.spx",
+      "size": 10016
+    },
+    {
+      "name": "powers_4",
+      "version": "1.0.0",
+      "description": "Numbers to the power 4",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/powers_4/powers_4.spx",
+      "size": 8192
+    },
+    {
+      "name": "powers_5",
+      "version": "1.0.0",
+      "description": "Numbers to the power 5",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/powers_5/powers_5.spx",
+      "size": 8256
+    },
+    {
+      "name": "powers_6",
+      "version": "1.0.0",
+      "description": "Numbers to the power 6",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/powers_6/powers_6.spx",
+      "size": 8288
+    },
+    {
+      "name": "powers_7",
+      "version": "1.0.0",
+      "description": "Numbers to the power 7",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/powers_7/powers_7.spx",
+      "size": 8352
+    },
+    {
+      "name": "powers_8",
+      "version": "1.0.0",
+      "description": "Numbers to the power 8",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/powers_8/powers_8.spx",
+      "size": 8384
+    },
+    {
+      "name": "powers_10",
+      "version": "1.0.0",
+      "description": "Numbers to the power 10",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/powers_10/powers_10.spx",
+      "size": 7936
+    },
+    {
+      "name": "powers_12",
+      "version": "1.0.0",
+      "description": "Numbers to the power 12",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/powers_12/powers_12.spx",
+      "size": 7968
+    },
+    {
+      "name": "powers_16",
+      "version": "1.0.0",
+      "description": "Numbers to the power 16",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/powers_16/powers_16.spx",
+      "size": 8064
+    },
+    {
+      "name": "square_root",
+      "version": "1.0.0",
+      "description": "Square roots from 1 to 200",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/square_root/square_root.spx",
+      "size": 12416
+    },
+    {
+      "name": "cube_root",
+      "version": "1.0.0",
+      "description": "Cube roots from 1 to 100",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/cube_root/cube_root.spx",
+      "size": 9696
+    },
+    {
+      "name": "binary_8b",
+      "version": "1.0.0",
+      "description": "Eight bit binary",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/binary_8b/binary_8b.spx",
+      "size": 14528
+    },
+    {
+      "name": "octal_0_255",
+      "version": "1.0.0",
+      "description": "Octal numbers",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/octal_0_255/octal_0_255.spx",
+      "size": 13152
+    },
+    {
+      "name": "hex_codes",
+      "version": "1.0.0",
+      "description": "Hexadecimal numbers",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/hex_codes/hex_codes.spx",
+      "size": 12992
+    },
+    {
+      "name": "roman_big",
+      "version": "1.0.0",
+      "description": "Roman numerals 100 to 399",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/roman_big/roman_big.spx",
+      "size": 15296
+    },
+    {
+      "name": "decimal_eq",
+      "version": "1.0.0",
+      "description": "Fractions as decimals",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/decimal_eq/decimal_eq.spx",
+      "size": 8592
+    },
+    {
+      "name": "divisors",
+      "version": "1.0.0",
+      "description": "Divisors of 1 to 100",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/divisors/divisors.spx",
+      "size": 10304
+    },
+    {
+      "name": "prime_fact",
+      "version": "1.0.0",
+      "description": "Prime factorisation",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/prime_fact/prime_fact.spx",
+      "size": 12272
+    },
+    {
+      "name": "triangular",
+      "version": "1.0.0",
+      "description": "Triangular numbers",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/triangular/triangular.spx",
+      "size": 9536
+    },
+    {
+      "name": "log_table",
+      "version": "1.0.0",
+      "description": "Common logarithms",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/log_table/log_table.spx",
+      "size": 9696
+    },
+    {
+      "name": "sin_table",
+      "version": "1.0.0",
+      "description": "Sine by degree",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/sin_table/sin_table.spx",
+      "size": 9104
+    },
+    {
+      "name": "cos_table",
+      "version": "1.0.0",
+      "description": "Cosine by degree",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/cos_table/cos_table.spx",
+      "size": 9104
+    },
+    {
+      "name": "radians",
+      "version": "1.0.0",
+      "description": "Degrees to radians",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/radians/radians.spx",
+      "size": 9072
+    },
+    {
+      "name": "c_to_f",
+      "version": "1.0.0",
+      "description": "Celsius to Fahrenheit",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/c_to_f/c_to_f.spx",
+      "size": 7792
+    },
+    {
+      "name": "f_to_c",
+      "version": "1.0.0",
+      "description": "Fahrenheit to Celsius",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/f_to_c/f_to_c.spx",
+      "size": 8336
+    },
+    {
+      "name": "kmh_to_mph",
+      "version": "1.0.0",
+      "description": "Speed conversion",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/kmh_to_mph/kmh_to_mph.spx",
+      "size": 7728
+    },
+    {
+      "name": "mph_to_kmh",
+      "version": "1.0.0",
+      "description": "Speed conversion",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/mph_to_kmh/mph_to_kmh.spx",
+      "size": 7984
+    },
+    {
+      "name": "knot_to_kmh",
+      "version": "1.0.0",
+      "description": "Boat and air speed",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/knot_to_kmh/knot_to_kmh.spx",
+      "size": 7952
+    },
+    {
+      "name": "kg_to_lb",
+      "version": "1.0.0",
+      "description": "Mass conversion",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/kg_to_lb/kg_to_lb.spx",
+      "size": 8240
+    },
+    {
+      "name": "lb_to_kg",
+      "version": "1.0.0",
+      "description": "Mass conversion",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/lb_to_kg/lb_to_kg.spx",
+      "size": 8272
+    },
+    {
+      "name": "stone_to_kg",
+      "version": "1.0.0",
+      "description": "Body weight",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/stone_to_kg/stone_to_kg.spx",
+      "size": 7952
+    },
+    {
+      "name": "oz_to_grams",
+      "version": "1.0.0",
+      "description": "Cooking mass",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/oz_to_grams/oz_to_grams.spx",
+      "size": 8048
+    },
+    {
+      "name": "cm_to_in",
+      "version": "1.0.0",
+      "description": "Length conversion",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/cm_to_in/cm_to_in.spx",
+      "size": 8240
+    },
+    {
+      "name": "in_to_cm",
+      "version": "1.0.0",
+      "description": "Length conversion",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/in_to_cm/in_to_cm.spx",
+      "size": 8464
+    },
+    {
+      "name": "m_to_ft",
+      "version": "1.0.0",
+      "description": "Length conversion",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/m_to_ft/m_to_ft.spx",
+      "size": 8464
+    },
+    {
+      "name": "ft_to_m",
+      "version": "1.0.0",
+      "description": "Length conversion",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/ft_to_m/ft_to_m.spx",
+      "size": 7984
+    },
+    {
+      "name": "l_to_gal",
+      "version": "1.0.0",
+      "description": "Volume conversion",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/l_to_gal/l_to_gal.spx",
+      "size": 8464
+    },
+    {
+      "name": "gal_to_l",
+      "version": "1.0.0",
+      "description": "Volume conversion",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/gal_to_l/gal_to_l.spx",
+      "size": 8496
+    },
+    {
+      "name": "acres_to_ha",
+      "version": "1.0.0",
+      "description": "Land area",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/acres_to_ha/acres_to_ha.spx",
+      "size": 8464
+    },
+    {
+      "name": "bar_to_psi",
+      "version": "1.0.0",
+      "description": "Pressure conversion",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/bar_to_psi/bar_to_psi.spx",
+      "size": 8272
+    },
+    {
+      "name": "psi_to_bar",
+      "version": "1.0.0",
+      "description": "Pressure conversion",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/psi_to_bar/psi_to_bar.spx",
+      "size": 7728
+    },
+    {
+      "name": "kpa_to_psi",
+      "version": "1.0.0",
+      "description": "Pressure conversion",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/kpa_to_psi/kpa_to_psi.spx",
+      "size": 7760
+    },
+    {
+      "name": "w_to_hp",
+      "version": "1.0.0",
+      "description": "Power conversion",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/w_to_hp/w_to_hp.spx",
+      "size": 8240
+    },
+    {
+      "name": "nm_to_ft_lb",
+      "version": "1.0.0",
+      "description": "Torque conversion",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/nm_to_ft_lb/nm_to_ft_lb.spx",
+      "size": 8240
+    },
+    {
+      "name": "dbm_to_mw",
+      "version": "1.0.0",
+      "description": "Radio power",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/dbm_to_mw/dbm_to_mw.spx",
+      "size": 7760
+    },
+    {
+      "name": "hz_period",
+      "version": "1.0.0",
+      "description": "Frequency to period",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/hz_period/hz_period.spx",
+      "size": 9824
+    },
+    {
+      "name": "us_pres",
+      "version": "1.0.0",
+      "description": "US presidents in order",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/us_pres/us_pres.spx",
+      "size": 8848
+    },
+    {
+      "name": "amendments",
+      "version": "1.0.0",
+      "description": "US constitutional amendments",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/amendments/amendments.spx",
+      "size": 8336
+    },
+    {
+      "name": "constellat",
+      "version": "1.0.0",
+      "description": "Constellations",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/constellat/constellat.spx",
+      "size": 8064
+    },
+    {
+      "name": "stars",
+      "version": "1.0.0",
+      "description": "Brightest stars",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/stars/stars.spx",
+      "size": 7968
+    },
+    {
+      "name": "amino_acids",
+      "version": "1.0.0",
+      "description": "The twenty amino acids",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/amino_acids/amino_acids.spx",
+      "size": 8000
+    },
+    {
+      "name": "vitamins",
+      "version": "1.0.0",
+      "description": "Vitamins and sources",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/vitamins/vitamins.spx",
+      "size": 7760
+    },
+    {
+      "name": "blood_types",
+      "version": "1.0.0",
+      "description": "Blood donation",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/blood_types/blood_types.spx",
+      "size": 7552
+    },
+    {
+      "name": "bones",
+      "version": "1.0.0",
+      "description": "Major bones",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/bones/bones.spx",
+      "size": 7872
+    },
+    {
+      "name": "dinosaurs",
+      "version": "1.0.0",
+      "description": "Well known dinosaurs",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/dinosaurs/dinosaurs.spx",
+      "size": 8040
+    },
+    {
+      "name": "dog_breeds",
+      "version": "1.0.0",
+      "description": "Dog breeds",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/dog_breeds/dog_breeds.spx",
+      "size": 8072
+    },
+    {
+      "name": "cat_breeds",
+      "version": "1.0.0",
+      "description": "Cat breeds",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/cat_breeds/cat_breeds.spx",
+      "size": 7712
+    },
+    {
+      "name": "trees",
+      "version": "1.0.0",
+      "description": "Common trees",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/trees/trees.spx",
+      "size": 7856
+    },
+    {
+      "name": "flowers",
+      "version": "1.0.0",
+      "description": "Flowers and meanings",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/flowers/flowers.spx",
+      "size": 7896
+    },
+    {
+      "name": "gemstones",
+      "version": "1.0.0",
+      "description": "Gemstones",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/gemstones/gemstones.spx",
+      "size": 7712
+    },
+    {
+      "name": "mohs",
+      "version": "1.0.0",
+      "description": "Mohs hardness scale",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/mohs/mohs.spx",
+      "size": 7616
+    },
+    {
+      "name": "clouds",
+      "version": "1.0.0",
+      "description": "Cloud types",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/clouds/clouds.spx",
+      "size": 7688
+    },
+    {
+      "name": "beaufort",
+      "version": "1.0.0",
+      "description": "Beaufort wind scale",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/beaufort/beaufort.spx",
+      "size": 7664
+    },
+    {
+      "name": "uv_index",
+      "version": "1.0.0",
+      "description": "UV index bands",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/uv_index/uv_index.spx",
+      "size": 7440
+    },
+    {
+      "name": "hurricane",
+      "version": "1.0.0",
+      "description": "Hurricane categories",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/hurricane/hurricane.spx",
+      "size": 7376
+    },
+    {
+      "name": "tornado_ef",
+      "version": "1.0.0",
+      "description": "Tornado EF scale",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/tornado_ef/tornado_ef.spx",
+      "size": 7456
+    },
+    {
+      "name": "http_codes",
+      "version": "1.0.0",
+      "description": "HTTP status codes",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/http_codes/http_codes.spx",
+      "size": 8296
+    },
+    {
+      "name": "file_types",
+      "version": "1.0.0",
+      "description": "File extensions",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/file_types/file_types.spx",
+      "size": 8000
+    },
+    {
+      "name": "ports",
+      "version": "1.0.0",
+      "description": "Common TCP ports",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/ports/ports.spx",
+      "size": 8000
+    },
+    {
+      "name": "git_cmds",
+      "version": "1.0.0",
+      "description": "Git commands",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/git_cmds/git_cmds.spx",
+      "size": 7936
+    },
+    {
+      "name": "regex",
+      "version": "1.0.0",
+      "description": "Regular expression tokens",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/regex/regex.spx",
+      "size": 7600
+    },
+    {
+      "name": "si_units",
+      "version": "1.0.0",
+      "description": "SI base and derived units",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/si_units/si_units.spx",
+      "size": 7616
+    },
+    {
+      "name": "res_colors",
+      "version": "1.0.0",
+      "description": "Resistor colour code",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/res_colors/res_colors.spx",
+      "size": 7616
+    },
+    {
+      "name": "e12",
+      "version": "1.0.0",
+      "description": "E12 resistor series",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/e12/e12.spx",
+      "size": 7456
+    },
+    {
+      "name": "note_freq",
+      "version": "1.0.0",
+      "description": "Musical note frequencies",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/note_freq/note_freq.spx",
+      "size": 7600
+    },
+    {
+      "name": "poker_hands",
+      "version": "1.0.0",
+      "description": "Poker hand rankings",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/poker_hands/poker_hands.spx",
+      "size": 7584
+    },
+    {
+      "name": "messier",
+      "version": "1.0.0",
+      "description": "Messier objects",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/messier/messier.spx",
+      "size": 7856
+    },
+    {
+      "name": "rocks",
+      "version": "1.0.0",
+      "description": "Rock types",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/rocks/rocks.spx",
+      "size": 7736
+    },
+    {
+      "name": "threads",
+      "version": "1.0.0",
+      "description": "Metric coarse threads",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/threads/threads.spx",
+      "size": 7584
+    },
+    {
+      "name": "envelope",
+      "version": "1.0.0",
+      "description": "Envelope sizes",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/envelope/envelope.spx",
+      "size": 7584
+    },
+    {
+      "name": "photo_sizes",
+      "version": "1.0.0",
+      "description": "Photo print sizes",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/photo_sizes/photo_sizes.spx",
+      "size": 7552
+    },
+    {
+      "name": "resolution",
+      "version": "1.0.0",
+      "description": "Screen resolutions",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/resolution/resolution.spx",
+      "size": 7616
+    },
+    {
+      "name": "f_stops",
+      "version": "1.0.0",
+      "description": "Camera f stops",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/f_stops/f_stops.spx",
+      "size": 7488
+    },
+    {
+      "name": "chess_open",
+      "version": "1.0.0",
+      "description": "Chess openings",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/chess_open/chess_open.spx",
+      "size": 7816
+    },
+    {
+      "name": "cocktails",
+      "version": "1.0.0",
+      "description": "Classic cocktails",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/cocktails/cocktails.spx",
+      "size": 7680
+    },
+    {
+      "name": "oven_gas",
+      "version": "1.0.0",
+      "description": "Oven gas marks",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/oven_gas/oven_gas.spx",
+      "size": 7504
+    },
+    {
+      "name": "times_21",
+      "version": "1.0.0",
+      "description": "The 21 times table",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/times_21/times_21.spx",
+      "size": 7456
+    },
+    {
+      "name": "times_22",
+      "version": "1.0.0",
+      "description": "The 22 times table",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/times_22/times_22.spx",
+      "size": 7456
+    },
+    {
+      "name": "times_23",
+      "version": "1.0.0",
+      "description": "The 23 times table",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/times_23/times_23.spx",
+      "size": 7456
+    },
+    {
+      "name": "times_24",
+      "version": "1.0.0",
+      "description": "The 24 times table",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/times_24/times_24.spx",
+      "size": 7456
+    },
+    {
+      "name": "times_25",
+      "version": "1.0.0",
+      "description": "The 25 times table",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/times_25/times_25.spx",
+      "size": 7456
+    },
+    {
+      "name": "times_26",
+      "version": "1.0.0",
+      "description": "The 26 times table",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/times_26/times_26.spx",
+      "size": 7456
+    },
+    {
+      "name": "times_27",
+      "version": "1.0.0",
+      "description": "The 27 times table",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/times_27/times_27.spx",
+      "size": 7456
+    },
+    {
+      "name": "times_28",
+      "version": "1.0.0",
+      "description": "The 28 times table",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/times_28/times_28.spx",
+      "size": 7456
+    },
+    {
+      "name": "times_29",
+      "version": "1.0.0",
+      "description": "The 29 times table",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/times_29/times_29.spx",
+      "size": 7456
+    },
+    {
+      "name": "times_30",
+      "version": "1.0.0",
+      "description": "The 30 times table",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/times_30/times_30.spx",
+      "size": 7456
+    },
+    {
+      "name": "squares_3",
+      "version": "1.0.0",
+      "description": "Squares from 401 to 600",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/squares_3/squares_3.spx",
+      "size": 12608
+    },
+    {
+      "name": "cubes_3",
+      "version": "1.0.0",
+      "description": "Cubes from 201 to 300",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/cubes_3/cubes_3.spx",
+      "size": 10080
+    },
+    {
+      "name": "pow_20",
+      "version": "1.0.0",
+      "description": "Numbers to the twentieth",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/pow_20/pow_20.spx",
+      "size": 7616
+    },
+    {
+      "name": "hex_256",
+      "version": "1.0.0",
+      "description": "Hexadecimal 256 to 511",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/hex_256/hex_256.spx",
+      "size": 13344
+    },
+    {
+      "name": "octal_256",
+      "version": "1.0.0",
+      "description": "Octal 256 to 511",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/octal_256/octal_256.spx",
+      "size": 13344
+    },
+    {
+      "name": "roman_400",
+      "version": "1.0.0",
+      "description": "Roman numerals 400 to 999",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/roman_400/roman_400.spx",
+      "size": 8736
+    },
+    {
+      "name": "fraction_2",
+      "version": "1.0.0",
+      "description": "More fractions",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/fraction_2/fraction_2.spx",
+      "size": 9584
+    },
+    {
+      "name": "divisors_2",
+      "version": "1.0.0",
+      "description": "Divisors of 101 to 200",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/divisors_2/divisors_2.spx",
+      "size": 10944
+    },
+    {
+      "name": "prime_f_2",
+      "version": "1.0.0",
+      "description": "Prime factors 201 to 400",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/prime_f_2/prime_f_2.spx",
+      "size": 12608
+    },
+    {
+      "name": "triang_2",
+      "version": "1.0.0",
+      "description": "Triangular numbers",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/triang_2/triang_2.spx",
+      "size": 9760
+    },
+    {
+      "name": "sin_2",
+      "version": "1.0.0",
+      "description": "Sine 361 to 720",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/sin_2/sin_2.spx",
+      "size": 9120
+    },
+    {
+      "name": "cos_2",
+      "version": "1.0.0",
+      "description": "Cosine 361 to 720",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/cos_2/cos_2.spx",
+      "size": 9120
+    },
+    {
+      "name": "tan_table",
+      "version": "1.0.0",
+      "description": "Tangent by degree",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/tan_table/tan_table.spx",
+      "size": 8112
+    },
+    {
+      "name": "radians_2",
+      "version": "1.0.0",
+      "description": "Degrees to radians",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/radians_2/radians_2.spx",
+      "size": 9120
+    },
+    {
+      "name": "c_to_f_2",
+      "version": "1.0.0",
+      "description": "Celsius to Fahrenheit",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/c_to_f_2/c_to_f_2.spx",
+      "size": 7904
+    },
+    {
+      "name": "f_to_c_2",
+      "version": "1.0.0",
+      "description": "Fahrenheit to Celsius",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/f_to_c_2/f_to_c_2.spx",
+      "size": 8224
+    },
+    {
+      "name": "kmh_210",
+      "version": "1.0.0",
+      "description": "Speed conversion",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/kmh_210/kmh_210.spx",
+      "size": 7744
+    },
+    {
+      "name": "mph_155",
+      "version": "1.0.0",
+      "description": "Speed conversion",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/mph_155/mph_155.spx",
+      "size": 8000
+    },
+    {
+      "name": "kg_205",
+      "version": "1.0.0",
+      "description": "Mass conversion",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/kg_205/kg_205.spx",
+      "size": 8768
+    },
+    {
+      "name": "lb_410",
+      "version": "1.0.0",
+      "description": "Mass conversion",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/lb_410/lb_410.spx",
+      "size": 8288
+    },
+    {
+      "name": "cm_205",
+      "version": "1.0.0",
+      "description": "Length conversion",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/cm_205/cm_205.spx",
+      "size": 8832
+    },
+    {
+      "name": "in_102",
+      "version": "1.0.0",
+      "description": "Length conversion",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/in_102/in_102.spx",
+      "size": 9824
+    },
+    {
+      "name": "m_102",
+      "version": "1.0.0",
+      "description": "Length conversion",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/m_102/m_102.spx",
+      "size": 9792
+    },
+    {
+      "name": "ft_310",
+      "version": "1.0.0",
+      "description": "Length conversion",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/ft_310/ft_310.spx",
+      "size": 8832
+    },
+    {
+      "name": "l_102",
+      "version": "1.0.0",
+      "description": "Volume conversion",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/l_102/l_102.spx",
+      "size": 12480
+    },
+    {
+      "name": "gal_52",
+      "version": "1.0.0",
+      "description": "Volume conversion",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/gal_52/gal_52.spx",
+      "size": 11184
+    },
+    {
+      "name": "acres_102",
+      "version": "1.0.0",
+      "description": "Land area",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/acres_102/acres_102.spx",
+      "size": 12544
+    },
+    {
+      "name": "bar_21",
+      "version": "1.0.0",
+      "description": "Pressure conversion",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/bar_21/bar_21.spx",
+      "size": 11568
+    },
+    {
+      "name": "psi_210",
+      "version": "1.0.0",
+      "description": "Pressure conversion",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/psi_210/psi_210.spx",
+      "size": 9280
+    },
+    {
+      "name": "w_2050",
+      "version": "1.0.0",
+      "description": "Power conversion",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/w_2050/w_2050.spx",
+      "size": 11424
+    },
+    {
+      "name": "nm_205",
+      "version": "1.0.0",
+      "description": "Torque conversion",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/nm_205/nm_205.spx",
+      "size": 11392
+    },
+    {
+      "name": "knots_62",
+      "version": "1.0.0",
+      "description": "Boat and air speed",
+      "author": "Solis OS",
+      "category": "Reference",
+      "file": "catalog/knots_62/knots_62.spx",
+      "size": 8224
+    },
+    {
+      "name": "trapezoid",
+      "version": "1.0.0",
+      "description": "Area of a trapezoid",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/trapezoid/trapezoid.spx",
+      "size": 8576
+    },
+    {
+      "name": "parallelog",
+      "version": "1.0.0",
+      "description": "Area of a parallelogram",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/parallelog/parallelog.spx",
+      "size": 8608
+    },
+    {
+      "name": "sphere",
+      "version": "1.0.0",
+      "description": "Sphere volume and surface",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/sphere/sphere.spx",
+      "size": 8712
+    },
+    {
+      "name": "cone",
+      "version": "1.0.0",
+      "description": "Cone volume",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/cone/cone.spx",
+      "size": 8800
+    },
+    {
+      "name": "pyramid",
+      "version": "1.0.0",
+      "description": "Square pyramid volume",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/pyramid/pyramid.spx",
+      "size": 8776
+    },
+    {
+      "name": "ellipse",
+      "version": "1.0.0",
+      "description": "Ellipse area and edge",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/ellipse/ellipse.spx",
+      "size": 8928
+    },
+    {
+      "name": "ring",
+      "version": "1.0.0",
+      "description": "Ring or annulus area",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/ring/ring.spx",
+      "size": 8672
+    },
+    {
+      "name": "sector",
+      "version": "1.0.0",
+      "description": "Circle sector",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/sector/sector.spx",
+      "size": 9024
+    },
+    {
+      "name": "box",
+      "version": "1.0.0",
+      "description": "Box volume and surface",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/box/box.spx",
+      "size": 8928
+    },
+    {
+      "name": "cube",
+      "version": "1.0.0",
+      "description": "Cube volume and surface",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/cube/cube.spx",
+      "size": 8576
+    },
+    {
+      "name": "tank",
+      "version": "1.0.0",
+      "description": "Cylindrical tank volume",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/tank/tank.spx",
+      "size": 8896
+    },
+    {
+      "name": "pipe",
+      "version": "1.0.0",
+      "description": "Pipe volume and weight",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/pipe/pipe.spx",
+      "size": 8960
+    },
+    {
+      "name": "room_area",
+      "version": "1.0.0",
+      "description": "Floor area and skirting",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/room_area/room_area.spx",
+      "size": 8640
+    },
+    {
+      "name": "wall_area",
+      "version": "1.0.0",
+      "description": "Wall area minus openings",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/wall_area/wall_area.spx",
+      "size": 8824
+    },
+    {
+      "name": "paint_need",
+      "version": "1.0.0",
+      "description": "Paint for two coats",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/paint_need/paint_need.spx",
+      "size": 8680
+    },
+    {
+      "name": "wallpaper",
+      "version": "1.0.0",
+      "description": "Wallpaper rolls",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/wallpaper/wallpaper.spx",
+      "size": 8424
+    },
+    {
+      "name": "tile_count",
+      "version": "1.0.0",
+      "description": "Tiles for an area",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/tile_count/tile_count.spx",
+      "size": 8552
+    },
+    {
+      "name": "flooring",
+      "version": "1.0.0",
+      "description": "Flooring boxes",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/flooring/flooring.spx",
+      "size": 8488
+    },
+    {
+      "name": "concrete",
+      "version": "1.0.0",
+      "description": "Concrete volume and bags",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/concrete/concrete.spx",
+      "size": 8872
+    },
+    {
+      "name": "mulch",
+      "version": "1.0.0",
+      "description": "Mulch for a bed",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/mulch/mulch.spx",
+      "size": 8608
+    },
+    {
+      "name": "gravel",
+      "version": "1.0.0",
+      "description": "Gravel tonnage",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/gravel/gravel.spx",
+      "size": 8832
+    },
+    {
+      "name": "topsoil",
+      "version": "1.0.0",
+      "description": "Topsoil volume",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/topsoil/topsoil.spx",
+      "size": 8616
+    },
+    {
+      "name": "fence",
+      "version": "1.0.0",
+      "description": "Fence posts and boards",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/fence/fence.spx",
+      "size": 8488
+    },
+    {
+      "name": "deck_boards",
+      "version": "1.0.0",
+      "description": "Deck board count",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/deck_boards/deck_boards.spx",
+      "size": 8616
+    },
+    {
+      "name": "board_feet",
+      "version": "1.0.0",
+      "description": "Lumber board feet",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/board_feet/board_feet.spx",
+      "size": 9096
+    },
+    {
+      "name": "roof_pitch",
+      "version": "1.0.0",
+      "description": "Roof pitch and angle",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/roof_pitch/roof_pitch.spx",
+      "size": 8512
+    },
+    {
+      "name": "roof_area",
+      "version": "1.0.0",
+      "description": "Roof area from footprint",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/roof_area/roof_area.spx",
+      "size": 9040
+    },
+    {
+      "name": "stair_rise",
+      "version": "1.0.0",
+      "description": "Stair rise and run",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/stair_rise/stair_rise.spx",
+      "size": 8480
+    },
+    {
+      "name": "gear_ratio",
+      "version": "1.0.0",
+      "description": "Gear ratio and speed",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/gear_ratio/gear_ratio.spx",
+      "size": 8600
+    },
+    {
+      "name": "tire_size",
+      "version": "1.0.0",
+      "description": "Tire diameter",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/tire_size/tire_size.spx",
+      "size": 8904
+    },
+    {
+      "name": "speedo_err",
+      "version": "1.0.0",
+      "description": "Speedometer error",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/speedo_err/speedo_err.spx",
+      "size": 8720
+    },
+    {
+      "name": "engine_cc",
+      "version": "1.0.0",
+      "description": "Engine displacement",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/engine_cc/engine_cc.spx",
+      "size": 8984
+    },
+    {
+      "name": "horsepower",
+      "version": "1.0.0",
+      "description": "Power from torque",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/horsepower/horsepower.spx",
+      "size": 8576
+    },
+    {
+      "name": "fuel_range",
+      "version": "1.0.0",
+      "description": "Range from a tank",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/fuel_range/fuel_range.spx",
+      "size": 8488
+    },
+    {
+      "name": "trip_fuel",
+      "version": "1.0.0",
+      "description": "Fuel and cost for a trip",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/trip_fuel/trip_fuel.spx",
+      "size": 8848
+    },
+    {
+      "name": "ev_cost",
+      "version": "1.0.0",
+      "description": "Electric driving cost",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/ev_cost/ev_cost.spx",
+      "size": 8840
+    },
+    {
+      "name": "solar_size",
+      "version": "1.0.0",
+      "description": "Solar array size",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/solar_size/solar_size.spx",
+      "size": 8504
+    },
+    {
+      "name": "batt_life",
+      "version": "1.0.0",
+      "description": "Battery runtime",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/batt_life/batt_life.spx",
+      "size": 8768
+    },
+    {
+      "name": "water_need",
+      "version": "1.0.0",
+      "description": "Daily water target",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/water_need/water_need.spx",
+      "size": 8632
+    },
+    {
+      "name": "steps_cal",
+      "version": "1.0.0",
+      "description": "Calories from steps",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/steps_cal/steps_cal.spx",
+      "size": 8632
+    },
+    {
+      "name": "heart_rate",
+      "version": "1.0.0",
+      "description": "Training heart rates",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/heart_rate/heart_rate.spx",
+      "size": 8648
+    },
+    {
+      "name": "one_rep_max",
+      "version": "1.0.0",
+      "description": "Estimated one rep max",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/one_rep_max/one_rep_max.spx",
+      "size": 8568
+    },
+    {
+      "name": "dog_age",
+      "version": "1.0.0",
+      "description": "Dog years in human years",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/dog_age/dog_age.spx",
+      "size": 8392
+    },
+    {
+      "name": "cat_age",
+      "version": "1.0.0",
+      "description": "Cat years in human years",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/cat_age/cat_age.spx",
+      "size": 8680
+    },
+    {
+      "name": "a1c_eag",
+      "version": "1.0.0",
+      "description": "A1c to average glucose",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/a1c_eag/a1c_eag.spx",
+      "size": 8424
+    },
+    {
+      "name": "glucose",
+      "version": "1.0.0",
+      "description": "Glucose unit conversion",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/glucose/glucose.spx",
+      "size": 8360
+    },
+    {
+      "name": "cholesterol",
+      "version": "1.0.0",
+      "description": "Cholesterol ratio",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/cholesterol/cholesterol.spx",
+      "size": 8376
+    },
+    {
+      "name": "bp_category",
+      "version": "1.0.0",
+      "description": "Blood pressure category",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/bp_category/bp_category.spx",
+      "size": 8240
+    },
+    {
+      "name": "waist_ratio",
+      "version": "1.0.0",
+      "description": "Waist to height ratio",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/waist_ratio/waist_ratio.spx",
+      "size": 8384
+    },
+    {
+      "name": "protein",
+      "version": "1.0.0",
+      "description": "Daily protein target",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/protein/protein.spx",
+      "size": 8480
+    },
+    {
+      "name": "macro_split",
+      "version": "1.0.0",
+      "description": "Macros from calories",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/macro_split/macro_split.spx",
+      "size": 8992
+    },
+    {
+      "name": "recipe",
+      "version": "1.0.0",
+      "description": "Scale a recipe",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/recipe/recipe.spx",
+      "size": 8656
+    },
+    {
+      "name": "oven_temp",
+      "version": "1.0.0",
+      "description": "Oven temperature",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/oven_temp/oven_temp.spx",
+      "size": 8376
+    },
+    {
+      "name": "dough_hydr",
+      "version": "1.0.0",
+      "description": "Dough hydration",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/dough_hydr/dough_hydr.spx",
+      "size": 8424
+    },
+    {
+      "name": "brine",
+      "version": "1.0.0",
+      "description": "Brine salt weight",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/brine/brine.spx",
+      "size": 8576
+    },
+    {
+      "name": "coffee",
+      "version": "1.0.0",
+      "description": "Coffee dose",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/coffee/coffee.spx",
+      "size": 8512
+    },
+    {
+      "name": "pizza_dough",
+      "version": "1.0.0",
+      "description": "Dough for pizza balls",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/pizza_dough/pizza_dough.spx",
+      "size": 8552
+    },
+    {
+      "name": "butter_swap",
+      "version": "1.0.0",
+      "description": "Butter to oil",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/butter_swap/butter_swap.spx",
+      "size": 8520
+    },
+    {
+      "name": "flour_cups",
+      "version": "1.0.0",
+      "description": "Grams to cups",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/flour_cups/flour_cups.spx",
+      "size": 8488
+    },
+    {
+      "name": "defrost",
+      "version": "1.0.0",
+      "description": "Fridge defrost time",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/defrost/defrost.spx",
+      "size": 8240
+    },
+    {
+      "name": "pasta_port",
+      "version": "1.0.0",
+      "description": "Dry pasta per person",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/pasta_port/pasta_port.spx",
+      "size": 8240
+    },
+    {
+      "name": "series_r",
+      "version": "1.0.0",
+      "description": "Resistors in series",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/series_r/series_r.spx",
+      "size": 8912
+    },
+    {
+      "name": "rc_time",
+      "version": "1.0.0",
+      "description": "RC time constant",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/rc_time/rc_time.spx",
+      "size": 8632
+    },
+    {
+      "name": "lc_freq",
+      "version": "1.0.0",
+      "description": "LC resonance",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/lc_freq/lc_freq.spx",
+      "size": 8888
+    },
+    {
+      "name": "antenna",
+      "version": "1.0.0",
+      "description": "Antenna length",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/antenna/antenna.spx",
+      "size": 8584
+    },
+    {
+      "name": "inverter",
+      "version": "1.0.0",
+      "description": "Inverter current draw",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/inverter/inverter.spx",
+      "size": 8712
+    },
+    {
+      "name": "generator",
+      "version": "1.0.0",
+      "description": "Generator kVA",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/generator/generator.spx",
+      "size": 8624
+    },
+    {
+      "name": "ups_runtime",
+      "version": "1.0.0",
+      "description": "UPS battery runtime",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/ups_runtime/ups_runtime.spx",
+      "size": 8664
+    },
+    {
+      "name": "insulation",
+      "version": "1.0.0",
+      "description": "Insulation R value",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/insulation/insulation.spx",
+      "size": 8576
+    },
+    {
+      "name": "heat_loss",
+      "version": "1.0.0",
+      "description": "Wall heat loss",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/heat_loss/heat_loss.spx",
+      "size": 8672
+    },
+    {
+      "name": "aircon_btu",
+      "version": "1.0.0",
+      "description": "Air conditioner size",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/aircon_btu/aircon_btu.spx",
+      "size": 8616
+    },
+    {
+      "name": "heater_size",
+      "version": "1.0.0",
+      "description": "Room heater size",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/heater_size/heater_size.spx",
+      "size": 8744
+    },
+    {
+      "name": "tile_glue",
+      "version": "1.0.0",
+      "description": "Tile adhesive",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/tile_glue/tile_glue.spx",
+      "size": 8440
+    },
+    {
+      "name": "screed",
+      "version": "1.0.0",
+      "description": "Floor screed volume",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/screed/screed.spx",
+      "size": 8680
+    },
+    {
+      "name": "plaster",
+      "version": "1.0.0",
+      "description": "Plaster quantity",
+      "author": "Solis OS",
+      "category": "Calculators",
+      "file": "catalog/plaster/plaster.spx",
+      "size": 8680
+    },
+    {
+      "name": "all_upper",
+      "version": "1.0.0",
+      "description": "Uppercase everything",
+      "author": "Solis OS",
+      "category": "Text",
+      "file": "catalog/all_upper/all_upper.spx",
+      "size": 6672
+    },
+    {
+      "name": "all_lower",
+      "version": "1.0.0",
+      "description": "Lowercase everything",
+      "author": "Solis OS",
+      "category": "Text",
+      "file": "catalog/all_lower/all_lower.spx",
+      "size": 6672
+    },
+    {
+      "name": "title_it",
+      "version": "1.0.0",
+      "description": "Title case text",
+      "author": "Solis OS",
+      "category": "Text",
+      "file": "catalog/title_it/title_it.spx",
+      "size": 7104
+    },
+    {
+      "name": "swap_case",
+      "version": "1.0.0",
+      "description": "Swap letter case",
+      "author": "Solis OS",
+      "category": "Text",
+      "file": "catalog/swap_case/swap_case.spx",
+      "size": 6944
+    },
+    {
+      "name": "trim_all",
+      "version": "1.0.0",
+      "description": "Trim every line",
+      "author": "Solis OS",
+      "category": "Text",
+      "file": "catalog/trim_all/trim_all.spx",
+      "size": 7264
+    },
+    {
+      "name": "spaces_out",
+      "version": "1.0.0",
+      "description": "Collapse whitespace",
+      "author": "Solis OS",
+      "category": "Text",
+      "file": "catalog/spaces_out/spaces_out.spx",
+      "size": 7072
+    },
+    {
+      "name": "line_dedup",
+      "version": "1.0.0",
+      "description": "Remove duplicate lines",
+      "author": "Solis OS",
+      "category": "Text",
+      "file": "catalog/line_dedup/line_dedup.spx",
+      "size": 8480
+    },
+    {
+      "name": "sort_it",
+      "version": "1.0.0",
+      "description": "Sort the words",
+      "author": "Solis OS",
+      "category": "Text",
+      "file": "catalog/sort_it/sort_it.spx",
+      "size": 7744
+    },
+    {
+      "name": "flip_it",
+      "version": "1.0.0",
+      "description": "Flip word order",
+      "author": "Solis OS",
+      "category": "Text",
+      "file": "catalog/flip_it/flip_it.spx",
+      "size": 7168
+    },
+    {
+      "name": "mirror_it",
+      "version": "1.0.0",
+      "description": "Mirror the text",
+      "author": "Solis OS",
+      "category": "Text",
+      "file": "catalog/mirror_it/mirror_it.spx",
+      "size": 7104
+    },
+    {
+      "name": "caesar_3",
+      "version": "1.0.0",
+      "description": "Shift letters by three",
+      "author": "Solis OS",
+      "category": "Text",
+      "file": "catalog/caesar_3/caesar_3.spx",
+      "size": 7040
+    },
+    {
+      "name": "atbash_2",
+      "version": "1.0.0",
+      "description": "Mirror the alphabet",
+      "author": "Solis OS",
+      "category": "Text",
+      "file": "catalog/atbash_2/atbash_2.spx",
+      "size": 6976
+    },
+    {
+      "name": "morse_2",
+      "version": "1.0.0",
+      "description": "Text to Morse",
+      "author": "Solis OS",
+      "category": "Text",
+      "file": "catalog/morse_2/morse_2.spx",
+      "size": 7752
+    },
+    {
+      "name": "hex_2",
+      "version": "1.0.0",
+      "description": "Text to hexadecimal",
+      "author": "Solis OS",
+      "category": "Text",
+      "file": "catalog/hex_2/hex_2.spx",
+      "size": 7752
+    },
+    {
+      "name": "binary_2",
+      "version": "1.0.0",
+      "description": "Text to binary",
+      "author": "Solis OS",
+      "category": "Text",
+      "file": "catalog/binary_2/binary_2.spx",
+      "size": 7752
+    },
+    {
+      "name": "slug_2",
+      "version": "1.0.0",
+      "description": "Text to URL slug",
+      "author": "Solis OS",
+      "category": "Text",
+      "file": "catalog/slug_2/slug_2.spx",
+      "size": 7040
+    },
+    {
+      "name": "digit_only",
+      "version": "1.0.0",
+      "description": "Keep only digits",
+      "author": "Solis OS",
+      "category": "Text",
+      "file": "catalog/digit_only/digit_only.spx",
+      "size": 6880
+    },
+    {
+      "name": "no_vowels",
+      "version": "1.0.0",
+      "description": "Remove the vowels",
+      "author": "Solis OS",
+      "category": "Text",
+      "file": "catalog/no_vowels/no_vowels.spx",
+      "size": 6976
+    },
+    {
+      "name": "quoted",
+      "version": "1.0.0",
+      "description": "Quote and bracket text",
+      "author": "Solis OS",
+      "category": "Text",
+      "file": "catalog/quoted/quoted.spx",
+      "size": 7104
+    },
+    {
+      "name": "repeat_2",
+      "version": "1.0.0",
+      "description": "Double the text",
+      "author": "Solis OS",
+      "category": "Text",
+      "file": "catalog/repeat_2/repeat_2.spx",
+      "size": 7296
+    },
+    {
+      "name": "number_2",
+      "version": "1.0.0",
+      "description": "Number the lines",
+      "author": "Solis OS",
+      "category": "Text",
+      "file": "catalog/number_2/number_2.spx",
+      "size": 7520
+    },
+    {
+      "name": "upper_lines",
+      "version": "1.0.0",
+      "description": "Uppercase each line",
+      "author": "Solis OS",
+      "category": "Text",
+      "file": "catalog/upper_lines/upper_lines.spx",
+      "size": 7456
+    },
+    {
+      "name": "lower_lines",
+      "version": "1.0.0",
+      "description": "Lowercase each line",
+      "author": "Solis OS",
+      "category": "Text",
+      "file": "catalog/lower_lines/lower_lines.spx",
+      "size": 7456
+    },
+    {
+      "name": "first_upper",
+      "version": "1.0.0",
+      "description": "Capitalise first letters",
+      "author": "Solis OS",
+      "category": "Text",
+      "file": "catalog/first_upper/first_upper.spx",
+      "size": 7008
+    }
+  ]
 }
